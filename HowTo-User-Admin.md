@@ -2,4 +2,4 @@
   - ```$ php app/console fos:user:create --super-admin```
   - ```$ php app/console sonata:admin:setup-acl```
   - ```$ php app/console sonata:admin:generate-object-acl```
-  - now go to ```catroid.local/app_dev.php/admin``` and enjoy ;)
+  - now go to ```localhost/path/to/symfony/app_dev.php/admin``` and enjoy ;)
