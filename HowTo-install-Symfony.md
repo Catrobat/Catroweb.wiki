@@ -1,0 +1,2 @@
+  - ```$ php composer.phar install```
+  - ```$ php app/console doctrine:schema:update --force```
