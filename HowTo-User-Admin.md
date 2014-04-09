@@ -1,5 +1,3 @@
-  - ```$ php composer.phar install```
-  - ```$ php app/console doctrine:schema:update --force```
   - ```$ php app/console init:acl```
   - ```$ php app/console fos:user:create --super-admin```
   - ```$ php app/console sonata:admin:setup-acl```
