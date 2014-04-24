@@ -1,4 +1,4 @@
-  - ```$ php bin/behat -p=api```
+  - ```$ php bin/behat```
   - ```$ php bin/phpspec run```
 
 If you get errors, try:
