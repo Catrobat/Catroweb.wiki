@@ -8,3 +8,6 @@ If you get errors, try:
 **CAUTION: Will delete your DB content**
   - ```$ php app/console catr:reset``` 
 
+
+Still problems? To debug, start behat with the pretty-formatter:
+  - ```$ php bin/behat -f pretty```
