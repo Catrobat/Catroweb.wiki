@@ -11,3 +11,5 @@ If you get errors, try:
 
 Still problems? To debug, start behat with the pretty-formatter:
   - ```$ php bin/behat -f pretty```
+
+Also, a screenshot is created if a webtest fails, you could check it out in ```testreports/screen```
