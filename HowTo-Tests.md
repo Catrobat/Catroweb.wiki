@@ -1,7 +1,7 @@
   - ```$ php bin/behat```
   - ```$ php bin/phpspec run```
 
-for some tests also phantom-js is needed:
+for the behat tests also phantom-js is needed:
   - ```$ phantomjs --webdriver=8643```
 
 If you get errors, try:
