@@ -1,13 +1,14 @@
-# Capifony
-We are using capifony to deploy to our development- and production-Server. To use capifony, please first run
-`gem install capifony`
+# Deployer
+We are using deployer to deploy to our development- and production-Server. 
 
-_Note: For `gem` you have to run `sudo apt-get install rubygems`_
-
-Next you have to modify the file app/config/deploy.rb. Ask our coordinator for the settings of server etc.
+- You may need to modify the file deploy.php. Ask our coordinator if specific settings are unclear.
+- Make sure you are in the correct network. (vpn)
 
 To deploy to the server, go into the root directory and run
 
-`cap deploy`
+`bin/dep deploy <stage_name>`
 
-Everything else should happen magically.
+Enter the correct password and everything else should happen magically.
+
+### Slack Webhook
+We also have a slack webhook for our deployment system. For more information ask our coordinator.
