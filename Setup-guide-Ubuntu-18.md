@@ -1,0 +1,105 @@
+# Setup Guide Ubuntu 18
+
+1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/)
+
+2. **Install**: 
+  ```
+  sudo apt-get install php php7.2-ldap php7.2-cli php7.2-curl php7.2-sqlite3 php7.2-intl php-apcu mariadb-server apache2 php-imagick php-mbstring php-gettext git curl npm ruby ruby-dev grunt php-xdebug phpmyadmin
+  sudo gem install sass
+  ```
+
+3. Configure and **set up MariaDb and Phpmyadmin**: 
+ 
+- phpmyadmin settings:  
+   - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
+   - choose dbconfig yes
+  ```
+  sudo phpenmod mbstring
+  sudo systemctl restart apache2
+  sudo mysql
+  update mysql.user set plugin='' where user='root';
+  update mysql.user set password=password('root') where user='root';
+  FLUSH PRIVILEGES;
+  ```
+  Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'password'
+  Replace 'password' with whatever you want.
+
+4. **Setup git** name and email:
+  ```
+  git config --global user.name "user_name"
+  git config --global user.email "email_id"
+  ```
+5. **Setup Catroweb**:
+  ```
+  git clone https://github.com/Catrobat/Catroweb-Symfony.git
+  cd Catroweb-Symfony
+  git checkout php7IWillSaveYou
+  curl -sS https://getcomposer.org/installer | php
+  ``` 
+  Login to http://localhost/phpmyadmin create a database called "symfony" 
+  (The name does not matter, but also change it in the parameter.yml files)
+  Create your local parameters.yml files based on the dist versions
+  ```
+  cp config/packages/parameters.yml.dist config/packages/parameters.yml
+  cp config/packages/test/parameters.yml.dist config/packages/test/parameters.yml
+  cp config/packages/dev/parameters.yml.dist config/packages/dev/parameters.yml
+  echo 'APP_ENV=dev' > .env.local
+  ```
+  Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
+  !! Use your database password !!! when updating the parameters.yml file
+  ```
+  npm install
+  sudo npm install grunt
+  php composer.phar install
+  php bin/console catrobat:reset --hard
+  grunt
+  ```
+
+6. **Setup Apache**:
+  ```
+  sudo ln -s <absolute path to the symfony public directory> /var/www/catroweb
+  sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
+  ```
+   Edit the catroweb.conf file
+  ```
+  sudo gedit /etc/apache2/sites-available/catroweb.conf
+  ```
+to look like this:
+  ```
+        ...
+ 
+	ServerName catroweb 
+	ServerAdmin webmaster@localhost 
+	DocumentRoot /var/www/catroweb 
+	<Directory /var/www/catroweb> 
+		DirectoryIndex /index.php 
+		FallbackResource /index.php 
+	</Directory>
+
+        ...
+  ```
+
+  Add at the top of the hosts file:
+  > 127.0.0.1                                  catroweb
+  ```
+  sudo gedit /etc/hosts
+  ```
+  Then set the correct configuration and restart apache2
+  ```
+  sudo a2dissite 000-default.conf
+  sudo a2ensite catroweb.conf
+  sudo service apache2 restart
+  ```
+
+7.  We test with Headless Chrome, so **install Google Chrome** from [here.](https://www.google.com/intl/deSet permissions gALL/chrome/)
+
+8. Go to the root of the project and execute the to **set permissions**: 
+  ```
+  rm -rf var/cache/*
+  rm -rf var/log/*
+  HTTPDUSER=`ps aux | grep -E '[a]pache|[h]ttpd|[_]www|[w]ww-data|[n]ginx' | grep -v root | head -1 | cut -d\  -f1`
+  sudo setfacl -R -m u:"$HTTPDUSER":rwX -m u:`whoami`:rwX var/cache var/log 
+  sudo setfacl -dR -m u:"$HTTPDUSER":rwX -m u:`whoami`:rwX var/cache var/log 
+  chmod o+w public/resources/ -R
+  chmod o+w+x tests/behat/sqlite/ -R
+  ```
