@@ -23,7 +23,6 @@ Here you can find additional Information that might be useful from time to time.
 - Working with [SASS](https://sass-lang.com/)
   -  [CheatSheet](https://sass-cheatsheet.brunoscopelliti.com/)
 ---
----
 - Working with [GRUNT](https://gruntjs.com/getting-started)
 ---
 
