@@ -1,4 +1,14 @@
-# Git Workflow
+# Workflow 
+ Always work with the latest version of the project
+  ```
+  git checkout develop
+  git pull
+  php composer.phar install
+  bin/console catro:reset --hard
+  grunt
+  ```
+
+## Git Workflow
 * Make sure that every commit has the correct commit message layout so it shows up on JIRA.
 * Squash your commits, there must be only 1 commit! (XX is the number of your commits)
   ```
