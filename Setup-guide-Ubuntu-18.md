@@ -33,7 +33,7 @@
   ```
   git clone https://github.com/Catrobat/Catroweb-Symfony.git
   cd Catroweb-Symfony
-  git checkout php7IWillSaveYou
+  git checkout develop
   curl -sS https://getcomposer.org/installer | php
   ``` 
   Login to http://localhost/phpmyadmin create a database called "symfony" 
