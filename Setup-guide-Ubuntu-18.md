@@ -4,7 +4,9 @@
 
 2. **Install**: 
   ```
-  sudo apt-get install php php7.2-ldap php7.2-cli php7.2-curl php7.2-sqlite3 php7.2-intl php-apcu mariadb-server apache2 php-imagick php-mbstring php-gettext git curl npm ruby ruby-dev grunt php-xdebug phpmyadmin
+sudo apt install php7.2-common php7.2-ldap php7.2-cli php7.2-curl php7.2-sqlite3 php7.2-intl php-apcu nginx mariadb-server php-imagick php-mbstring php-gettext git curl php-xdebug
+sudo apt install phpmyadmin
+sudo apt install npm ruby ruby-dev grunt  phpmyadmin
   sudo gem install sass
   ```
 
