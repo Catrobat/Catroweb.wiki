@@ -9,6 +9,7 @@ sudo apt install phpmyadmin
 sudo apt install npm ruby ruby-dev grunt  phpmyadmin
   sudo gem install sass
   ```
+You need Ubuntu 18.02 or higher to install MariaDb from apt in order for this step to work smoothely!
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
