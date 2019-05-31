@@ -9,3 +9,8 @@
 ### [Coding-Standard](https://github.com/Catrobat/Catroweb-Symfony/wiki/Coding-Standard)
 
 ### Tutorials and Cheat Sheets
+* [Resetting Project Permissions](https://github.com/Catrobat/Catroweb-Symfony/wiki/Resetting-project-permissions)
+* [Clearing the Cache](https://github.com/Catrobat/Catroweb-Symfony/wiki/Clearing-the-Cache)
+* [Testing Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Testing-Cheat-Sheet)
+* [Symfony Commands Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Symfony-Commands-Cheat-Sheet)
+* [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
