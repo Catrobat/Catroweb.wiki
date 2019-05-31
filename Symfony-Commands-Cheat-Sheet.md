@@ -1,4 +1,4 @@
-|| |
+|command|description|
 | ---- | ---- |
 | bin/console list | List console commands|
 | bin/console catrobat:reset --hard|Recreate database, clear cache |
