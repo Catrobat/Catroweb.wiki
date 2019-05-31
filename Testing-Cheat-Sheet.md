@@ -1,6 +1,4 @@
-### Testing Cheat Sheet
-
-Clear the test cache before starting the tests!
+Always clear the test cache before starting the tests!
 ```
   bin/console cache:clear -e test
 ```
