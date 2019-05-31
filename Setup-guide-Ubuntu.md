@@ -32,11 +32,14 @@ You need Ubuntu 18.02 or higher to install MariaDb from apt in order for this st
   git config --global user.name "user_name"
   git config --global user.email "email_id"
   ```
+4. Go to https://github.com/Catrobat/Catroweb-Symfony.git and fork the repository
 5. **Setup Catroweb**:
   ```
-  git clone https://github.com/Catrobat/Catroweb-Symfony.git
+  git clone <your-forked-repo>
   cd Catroweb-Symfony
+  git remote add catroweb https://github.com/Catrobat/Catroweb-Symfony.git
   git checkout develop
+  git pull catroweb develop
   curl -sS https://getcomposer.org/installer | php
   ``` 
   Login to http://localhost/phpmyadmin create a database called "symfony" 
