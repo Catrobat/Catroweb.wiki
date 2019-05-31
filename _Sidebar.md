@@ -16,6 +16,6 @@
 * [Commands Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Symfony-Commands-Cheat-Sheet)
 * [Working with flavors](https://github.com/Catrobat/Catroweb-Symfony/wiki/Flavors)
 * LDAP (ToDo)
-* Migrations (ToDo)
+* [Working with Migrations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Migrations)
 * OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
