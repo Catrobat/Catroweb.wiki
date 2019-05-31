@@ -15,5 +15,7 @@
 * [Testing Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Testing-Cheat-Sheet)
 * [Commands Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Symfony-Commands-Cheat-Sheet)
 * [Working with flavors](https://github.com/Catrobat/Catroweb-Symfony/wiki/Flavors)
-* [working with LDAP](https://github.com/Catrobat/Catroweb-Symfony/wiki/LDAP)
+* LDAP (ToDo)
+* Migrations (ToDo)
+* OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
