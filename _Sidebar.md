@@ -7,7 +7,7 @@
 ### How to contribute 
 * [Workflow](https://github.com/Catrobat/Catroweb-Symfony/wiki/Workflow)
 * [Coding-Standard](https://github.com/Catrobat/Catroweb-Symfony/wiki/Coding-Standard)
-* [https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Test](Testing)
+* [Testing](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Test)
 
 ### Tutorials and Cheat Sheets
 * [Resetting Project Permissions](https://github.com/Catrobat/Catroweb-Symfony/wiki/Resetting-project-permissions)
