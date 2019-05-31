@@ -1,4 +1,4 @@
-# Setup Guide Ubuntu 18
+# Setup Guide Ubuntu
 
 1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/)
 
