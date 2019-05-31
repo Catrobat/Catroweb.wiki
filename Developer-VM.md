@@ -15,15 +15,17 @@ You can get it [here.](https://1drv.ms/u/s!AuZE9YACHBqevUGpfxfLhGV0ta2r "https:/
   sudo apt-get update
   sudo apt-get upgrade
   ```
-3. Go to the project folder and **update the project**:
+3. **Fork the [catroweb repository](https://github.com/Catrobat/Catroweb-Symfony)**
+4. **Clone your forked repository**
+5. **Set the project permissions**
+6. **Update the project**:
   ```
-  cd ~/Catroweb-Symfony/
   git pull
   php composer.phar install
   php bin/console catrobat:reset --hard
   grunt
   ```
-4. Optional but recommended:
+7. Optional but recommended:
 Register phpStorm. <br />
 Students get a free license.More information at: https://www.jetbrains.com/student/
 
