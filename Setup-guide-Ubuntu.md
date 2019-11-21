@@ -41,8 +41,8 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   update mysql.user set password=password('root') where user='root';
   FLUSH PRIVILEGES;
   ```
-  Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'password'
-  Replace 'password' with whatever you want.
+  Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
+  Replace 'root' with whatever you want.
 
 4. **Setup git** name and email:
   ```
