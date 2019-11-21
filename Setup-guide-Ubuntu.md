@@ -1,15 +1,32 @@
 # Setup Guide Ubuntu
 
-1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/)
+1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDb from apt in order for this step to work smoothely!
+
+Optional:
+If you have already a 18.04.0 ubuntu lts system you have to upgrade to the current version 18.04.3:
+  ```
+sudo apt update
+sudo apt upgrade
+sudo do-release-upgrade
+  ```
+(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)
+Follow the installation guide (several times pressing y)
 
 2. **Install**: 
   ```
+sudo add-apt-repository ppa:ondrej/php #chose 2
+sudo apt update
+sudo apt upgrade
 sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-sqlite3 php7.3-intl php-apcu apache2 mariadb-server php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install phpmyadmin
 sudo apt install npm ruby ruby-dev grunt  phpmyadmin
+  ```
+At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
+  ```
   sudo gem install sass
   ```
-You need Ubuntu 18.02 or higher to install MariaDb 10.3 or higher from apt in order for this step to work smoothly!
+Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readme
+
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
@@ -53,8 +70,19 @@ You need Ubuntu 18.02 or higher to install MariaDb 10.3 or higher from apt in or
   ```
   Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
   !! Use your database password !!! when updating the parameters.yml file
+
+Update nodejs:
+Download latest stable [here](https://nodejs.org/en/) and follow all points of the installation guide [here.](https://github.com/nodejs/help/wiki/Installation).
+Hint: You must set VERSION=v??.??.? to the the version you have downloaded!
+Change with the same console back to the Catroweb-Symfony folder: 
   ```
-  npm install
+  sudo npm install npm@latest -g
+  npm i ajv
+  sudo npm install grunt --save-dev
+ ```
+If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
+ ```
+  sudo npm install
   sudo npm install grunt
   php composer.phar install
   php bin/console catrobat:reset --hard
