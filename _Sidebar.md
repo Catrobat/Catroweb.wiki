@@ -21,5 +21,4 @@
 * OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
 
-### How to deploy
-ToDo
+### [How to deploy](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Deploy)
