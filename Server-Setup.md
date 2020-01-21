@@ -155,15 +155,13 @@ sudo ln -s /etc/nginx/sites-available/catroweb /etc/nginx/sites-enabled
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
-8. Update nginx conf necessary? testing later
-
-9. Create our web folder and give the correct rights
+8. Create our web folder and give the correct rights
 ```
 sudo mkdir /var/www/share
 sudo chmod -R 0777 /var/www/share
 ```
 
-10. Deploy onto the server. For more details look into the "How to Deploy" section.
+9. Deploy onto the server. For more details look into the "How to Deploy" section.
     This will fail, but will create all necessary files under "/var/www/share/release".
 
    So now we can overwrite the parameters in config/packages/parameters.yml as needed.
@@ -180,7 +178,7 @@ Make sure to use the correct db name, and define a secret! Credentials can only 
 
  Those files keep the same content between every deployment and will not be overwritten!
 
-11. Now deploy again. It should work. Might need to restart the services on the server.
+10. Now deploy again. It should work. Might need to restart the services on the server.
 
 
 
