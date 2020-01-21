@@ -2,25 +2,29 @@
 
 1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDb from apt in order for this step to work smoothely!
 
-Optional you might want to update your OS version first:
-If you have already a 18.04.0 ubuntu lts system you have to upgrade to the current version 18.04.3:
+_Optional you might want to update your OS version first:_
+_If you have already a 18.04.0 ubuntu lts system you have to upgrade to the current version 18.04.3:_
   ```
 sudo apt update
 sudo apt upgrade
 sudo do-release-upgrade
   ```
-(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)
-Follow the installation guide (several times pressing y)
+_(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)_
+_Follow the installation guide (several times pressing y)_
 
 2. **Install**: 
   ```
-sudo add-apt-repository ppa:ondrej/php #chose 2
 sudo apt update
 sudo apt upgrade
 sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-sqlite3 php7.3-intl php-apcu apache2 mariadb-server php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install phpmyadmin
 sudo apt install npm ruby ruby-dev grunt  phpmyadmin
   ```
+If php7.3 is not available add the following repo and try again. (Choose #2)
+```
+sudo add-apt-repository ppa:ondrej/php 
+```
+
 At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
   ```
   sudo gem install sass
