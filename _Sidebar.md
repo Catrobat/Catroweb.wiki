@@ -20,3 +20,6 @@
 * [Working with Migrations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Migrations)
 * OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
+
+### How to deploy
+ToDo
