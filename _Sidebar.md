@@ -3,6 +3,7 @@
 ### Setting up the Project
 * [Ubuntu (VM or Native)](https://github.com/Catrobat/Catroweb-Symfony/wiki/Setup-guide-Ubuntu)
 * Docker (planned)
+* [Server Setup](https://github.com/Catrobat/Catroweb-Symfony/wiki/Server-Setup)
 
 ### How to contribute 
 * [Workflow](https://github.com/Catrobat/Catroweb-Symfony/wiki/Workflow)
