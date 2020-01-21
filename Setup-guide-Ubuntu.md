@@ -2,7 +2,7 @@
 
 1. Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDb from apt in order for this step to work smoothely!
 
-Optional:
+Optional you might want to update your OS version first:
 If you have already a 18.04.0 ubuntu lts system you have to upgrade to the current version 18.04.3:
   ```
 sudo apt update
