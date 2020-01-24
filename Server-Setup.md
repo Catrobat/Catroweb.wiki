@@ -27,7 +27,7 @@ ssh username@host
 
   FLUSH PRIVILEGES;
 
-  CREATE DATABASE catroweb
+  CREATE DATABASE catroweb;
   ```
 
 4. To be able to use our **deploy script** the /etc/sudoers file needs to be updated. Add the following lines at the bottom of the file.
