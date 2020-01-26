@@ -1,5 +1,3 @@
-# Setup Guide Ubuntu
-
 1. **Connect** (via SSH) to the server.
      Make sure to replace 'username' and 'host' with the correct username and host!
 ```
