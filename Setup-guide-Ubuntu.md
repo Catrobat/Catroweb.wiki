@@ -96,7 +96,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
   sudo npm install grunt
   php composer.phar install
   php bin/console catrobat:reset --hard
-  grunt
+  sudo grunt
   ```
 
 6. **Setup Apache**:
