@@ -24,6 +24,12 @@ If php7.3 is not available add the following repo and try again. (Choose #2)
 ```
 sudo add-apt-repository ppa:ondrej/php 
 ```
+If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed phpmyadmin, so you have to add the repository manually:
+  ```
+ sudo add-apt-repository ppa:phpmyadmin/ppa
+ sudo apt-get update
+ sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
+  ```
 
 At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
   ```
