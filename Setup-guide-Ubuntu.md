@@ -77,6 +77,8 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   cp config/packages/test/parameters.yml.dist config/packages/test/parameters.yml
   cp config/packages/dev/parameters.yml.dist config/packages/dev/parameters.yml
   echo -e 'APP_ENV=dev\nSECURE_SCHEME="http"' > .env.local
+  echo 'SECURE_SCHEME="http"' > .env.test.local
+  echo 'SECURE_SCHEME="http"' > .env.dev.local
   ```
   Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
   !! Use your database password !!! when updating the parameters.yml file
