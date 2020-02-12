@@ -149,4 +149,5 @@ to look like this:
   sudo setfacl -dR -m u:"$HTTPDUSER":rwX -m u:`whoami`:rwX var/cache var/log 
   chmod o+w public/resources/ -R
   chmod o+w+x tests/behat/sqlite/ -R
+  chmod -R 777 ./tests/testdata/DataFixtures/
   ```
