@@ -20,7 +20,7 @@ Some examples.
 - When there is some async javascript, because, for example, you clicked on some buttons, you might want to use something like `I wait for AJAX to finish`. Or it might be even better if you just wait for the object you need with something like `I wait for the element '#id' to contain 'message'`, `I wait for the element '#id' to be visible/exist/...`
 
 ### Additionally 
-Try not to use simple methods like `I should see 'message'`. Better check for that the correct element contains the correct content with methods like. 
+Try not to use simple methods like `I should see 'message'`. Better check that the correct element contains the correct content with methods like `The element '#id' should contain 'message'. 
 
 ***
 
