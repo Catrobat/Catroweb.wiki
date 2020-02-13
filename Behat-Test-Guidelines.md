@@ -1,9 +1,14 @@
 ### A new Feature must be a new feature file. 
 
-A feature file should only test exactly one feature. Try to keep Scenarios as small and possible. Just test what has to be checked. No need to check the same thing twice, or to check everything in one way too large scenario. You might even want to split your feature into multiple different feature files. When a scenario just checks for a button it might not need to have a background that creates multiple database entries that are not used. And the most important thing: Try to test for every possible scenario.
+- **A feature file** should only test exactly **one feature**. 
+- You might even want to split your feature into multiple different feature files.
+- Try to keep Scenarios as **small** and possible. No need to check everything in one way too large scenario. 
+- Just test what has to be checked. No need to check the same thing twice.
+- Keep the processing time as small as possible. When a scenario just checks for a button it does not need to have a background that creates multiple database entries that are not used. 
+- the most important thing: Try to **test for every possible scenario**.
 
 ### Prevent those timing issues
-Behat tests tend to check for elements before they are loaded from time to time. To prevent such timing issues always wait for objects you reference to be loaded. But only use wait in combination with conditions. <br/>
+Behat tests tend to check for elements before they are loaded from time to time. To prevent such timing issues always wait for objects you reference to be loaded. But only **use wait in combination with conditions**. <br/>
 Don't use something like `I wait for 1000 milliseconds`. Maybe this will increase the testing time unnecessarily or might not even be long enough for the object to load. Just make use of the wait function with a timeout and a condition. This condition defines what has to be fulfilled to continue.
 
 Some examples.
