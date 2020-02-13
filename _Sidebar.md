@@ -9,6 +9,7 @@
 * [Workflow](https://github.com/Catrobat/Catroweb-Symfony/wiki/Workflow)
 * [Coding-Standard](https://github.com/Catrobat/Catroweb-Symfony/wiki/Coding-Standard)
 * [Testing](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Test)
+* [Behat Guidelines](https://github.com/Catrobat/Catroweb-Symfony/wiki/Behat-Test-Guidelines)
 
 ### Tutorials and Cheat Sheets
 * [Resetting Project Permissions](https://github.com/Catrobat/Catroweb-Symfony/wiki/Resetting-project-permissions)
