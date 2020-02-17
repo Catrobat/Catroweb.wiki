@@ -21,5 +21,5 @@
 * [Working with Migrations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Migrations)
 * OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
-
+* [Uploading Catrobat project in VM](https://github.com/Catrobat/Catroweb-Symfony/wiki/Uploading-a-custom-Catrobat-project-in-the-VM)
 ### [How to deploy](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Deploy)
