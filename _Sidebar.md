@@ -22,5 +22,5 @@
 * OAuth (ToDo)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
 * [Uploading Catrobat project in VM](https://github.com/Catrobat/Catroweb-Symfony/wiki/Uploading-a-custom-Catrobat-project-in-the-VM)
-[Debugging with xDebug & PhpStorm](https://github.com/Catrobat/Catroweb-Symfony/wiki/Debugging-with-xDebug-&-PhpStorm)
+* [Debugging with xDebug & PhpStorm](https://github.com/Catrobat/Catroweb-Symfony/wiki/Debugging-with-xDebug-&-PhpStorm)
 ### [How to deploy](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Deploy)
