@@ -139,15 +139,8 @@ to look like this:
   
 7.  We test with Headless Chrome, so **install Google Chrome** from [here.](https://www.google.com/intl/deSet permissions gALL/chrome/)
 
-8. Go to the root of the project and execute the to **set permissions**:
+8. Go to the root of the project & and generate the ssh keys and set the **permissions**:
  
   ```
-  rm -rf var/cache/*
-  rm -rf var/log/*
-  HTTPDUSER=`ps aux | grep -E '[a]pache|[h]ttpd|[_]www|[w]ww-data|[n]ginx' | grep -v root | head -1 | cut -d\  -f1`
-  sudo setfacl -R -m u:"$HTTPDUSER":rwX -m u:`whoami`:rwX var/cache var/log 
-  sudo setfacl -dR -m u:"$HTTPDUSER":rwX -m u:`whoami`:rwX var/cache var/log 
-  chmod o+w public/resources/ -R
-  chmod o+w+x tests/behat/sqlite/ -R
-  chmod -R 777 ./tests/testdata/DataFixtures/
+  sh ./docker/app/set-test-permissions.sh
   ```
