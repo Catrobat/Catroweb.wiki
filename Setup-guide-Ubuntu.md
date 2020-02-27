@@ -121,7 +121,7 @@ to look like this:
 		DirectoryIndex /index.php 
 		FallbackResource /index.php 
 	</Directory>
-
+        SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
         ...
   ```
 
