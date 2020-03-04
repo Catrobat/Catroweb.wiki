@@ -1,5 +1,3 @@
-# Docker
-
 > For now catroweb with docker is for **local development** and **github actions**.
 
 ### Content
