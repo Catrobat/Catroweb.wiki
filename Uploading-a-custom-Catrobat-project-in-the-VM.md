@@ -1,7 +1,7 @@
-1. Download any catrobat project either from local SHARE or share.catrob.at
+1. Download any Catrobat project either from local SHARE or share.catrob.at
 2. The downloaded file is a zip archive and has the .catrobat extension
-3. Copy the .catrobat file into Catroweb-Symfony/public/resources/programs
-4. Invoke the import comand: **php bin/console catrobat:import public/resources/programs/ catroweb**
-5. The imported project should be now imported/uploaded
+3. Copy the .catrobat file into any folder. (E.g ~/share_projects)
+4. Invoke the import command: **php bin/console catrobat:import ~/share_projects catroweb**
+5. The imported project should be now imported/uploaded, and owned by the used called catroweb.
 
 
