@@ -16,7 +16,7 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo apt update
 sudo apt upgrade
-sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-sqlite3 php7.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
+sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
 sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
   ```
@@ -52,7 +52,6 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   FLUSH PRIVILEGES;
   ```
   Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
-  Replace 'root' with whatever you want.
 
 4. **Setup git** name and email:
   ```
@@ -77,8 +76,6 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   cp config/packages/test/parameters.yml.dist config/packages/test/parameters.yml
   cp config/packages/dev/parameters.yml.dist config/packages/dev/parameters.yml
   echo -e 'APP_ENV=dev\nSECURE_SCHEME="http"' > .env.local
-  echo 'SECURE_SCHEME="http"' > .env.test.local
-  echo 'SECURE_SCHEME="http"' > .env.dev.local
   ```
   Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
   !! Use your database password !!! when updating the parameters.yml file
