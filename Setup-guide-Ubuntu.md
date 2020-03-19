@@ -91,11 +91,11 @@ sudo chown -R $(whoami) /usr/local
 
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
-  sudo npm install
-  sudo npm install grunt
+  npm install
+  npm install grunt
   php composer.phar install
   php bin/console catrobat:reset --hard
-  sudo grunt
+  grunt
   ```
 
 6. **Setup Apache**:
