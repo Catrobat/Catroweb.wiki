@@ -42,6 +42,10 @@ sudo apt install npm
 npm install -g n
 n stable
 ```
+If you get permission errors run the following command and try again
+```
+sudo chown -R $(whoami) /usr/local
+```
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
