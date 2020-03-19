@@ -39,6 +39,12 @@ instead of
 bin/behat tests/behat/features/admin/xx.feature
 ```
 
+**Note**: Some behat tests might just fail because of timing issues. At the end just rerun the failed tests with
+```
+bin/behat --rerun
+```
+This will just execute the failed tests again.
+
 ---
 #### Test your Code Sytle
 
