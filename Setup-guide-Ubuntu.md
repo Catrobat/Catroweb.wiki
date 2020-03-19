@@ -48,6 +48,9 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   update mysql.user set plugin='' where user='root';
   update mysql.user set password=password('root') where user='root';
   FLUSH PRIVILEGES;
+  create database catroweb_test;
+  create database catroweb_dev;
+  exit
   ```
   Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
 
