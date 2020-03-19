@@ -16,10 +16,10 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo add-apt-repository ppa:ondrej/php 
 sudo apt update
-sudo apt upgrade
 sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
 sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
+sudo apt upgrade
   ```
 
 If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed phpmyadmin, so you have to add the repository manually:
