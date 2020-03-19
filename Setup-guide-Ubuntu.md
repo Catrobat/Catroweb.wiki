@@ -29,6 +29,11 @@ If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed 
  sudo apt install ruby ruby-dev grunt mariadb-server phpmyadmin
   ```
 
+If php admin has errors, just run:
+```
+sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
+```
+
 At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
   ```
   sudo gem install sass
