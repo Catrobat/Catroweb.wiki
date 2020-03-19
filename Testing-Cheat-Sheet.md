@@ -2,6 +2,7 @@ Always clear the test cache before starting the tests!
 ```
   bin/console cache:clear -e test
 ```
+
 |command|description |
 | ---- | ---- |
 |google-chrome-stable --headless --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222 | Starts Headless Chrome |
