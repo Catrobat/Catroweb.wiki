@@ -18,7 +18,7 @@ sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
-sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
+sudo apt install ruby ruby-dev grunt mariadb-server phpmyadmin
 sudo apt upgrade
   ```
 
@@ -26,7 +26,7 @@ If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed 
   ```
  sudo add-apt-repository ppa:phpmyadmin/ppa
  sudo apt update
- sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
+ sudo apt install ruby ruby-dev grunt mariadb-server phpmyadmin
   ```
 
 At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
@@ -35,6 +35,13 @@ At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
   ```
 Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readme
 
+
+Installing NPM and newest version of node
+```
+sudo apt install npm
+npm install -g n
+n stable
+```
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
@@ -78,15 +85,6 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
   !! Use your database password !!! when updating the parameters.yml file
 
-Update nodejs:
-Download latest stable [here](https://nodejs.org/en/) and follow all points of the installation guide [here.](https://github.com/nodejs/help/wiki/Installation).
-Hint: You must set VERSION=v??.??.? to the the version you have downloaded!
-Change with the same console back to the Catroweb-Symfony folder: 
-  ```
-  sudo npm install npm@latest -g
-  npm i ajv
-  sudo npm install grunt --save-dev
- ```
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
   sudo npm install
