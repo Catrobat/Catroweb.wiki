@@ -68,8 +68,7 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   git pull catroweb develop
   curl -sS https://getcomposer.org/installer | php
   ``` 
-  Login to http://localhost/phpmyadmin create a database called "symfony" 
-  (The name does not matter, but also change it in the parameter.yml files)
+  Login to http://localhost/phpmyadmin create 2 database called `catroweb_dev` and `catroweb_test` 
   Create your local parameters.yml files based on the dist versions
   ```
   cp config/packages/parameters.yml.dist config/packages/parameters.yml
