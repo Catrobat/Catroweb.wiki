@@ -16,11 +16,11 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo apt update
 sudo apt upgrade
-sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
+sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
 sudo apt install npm ruby ruby-dev grunt mariadb-server phpmyadmin
   ```
-If php7.3 is not available add the following repo and try again. (Choose #2)
+If php7.4 is not available add the following repo and try again. (Choose #2)
 ```
 sudo add-apt-repository ppa:ondrej/php 
 ```
