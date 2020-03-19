@@ -27,9 +27,10 @@ For our project we use three **different Test suites**. PhpSpec, PhpUnit and Beh
 | :-----: | :-----: | :---:    |
 | 0       | 0       | 8 (Admin)|
 
-Note: The first behat test using chrome headless always fails after clearing the cache.
-Just stop the test execution and restart the tests.
+**Note**: The first behat test using chrome headless might fail after clearing the cache.
+Just try to rerun the failed tests again.
 
+**Note**:  When running behat tests; make sure to define the suite when you are checking a specific feature. The test will be way much faster, since not every hook from every suite must be executed. Just from that one suite.
 ```
 bin/behat -s admin tests/behat/features/admin/xx.feature
 ```
@@ -37,8 +38,6 @@ instead of
 ```
 bin/behat tests/behat/features/admin/xx.feature
 ```
-
-Note:  When running behat tests; make sure to define the suite when you are checking a specific feature. The test will be way much faster, since not every hook from every suite must be executed. Just from that one suite.
 
 ---
 #### Test your Code Sytle
