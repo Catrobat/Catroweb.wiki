@@ -38,7 +38,7 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
-- phpmyadmin settings:  
+- db/phpmyadmin settings + db creation:  
    - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
    - choose dbconfig yes
   ```
@@ -69,7 +69,6 @@ Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readm
   git pull catroweb develop
   curl -sS https://getcomposer.org/installer | php
   ``` 
-  Login to http://localhost/phpmyadmin create 2 database called `catroweb_dev` and `catroweb_test` 
   Create your local parameters.yml files based on the dist versions
   ```
   cp config/packages/parameters.yml.dist config/packages/parameters.yml
