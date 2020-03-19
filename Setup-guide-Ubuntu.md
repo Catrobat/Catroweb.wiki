@@ -18,15 +18,30 @@ sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
-sudo apt install ruby ruby-dev grunt mariadb-server phpmyadmin
+sudo apt install ruby ruby-dev grunt
 sudo apt upgrade
   ```
+
+Install newest version of mariadb:
+https://computingforgeeks.com/install-mariadb-10-on-ubuntu-18-04-and-centos-7/
+```
+sudo apt-get install software-properties-common
+sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
+sudo add-apt-repository "deb [arch=amd64,arm64,ppc64el] http://mariadb.mirror.liquidtelecom.com/repo/10.4/ubuntu $(lsb_release -cs) main"
+sudo apt update
+sudo apt -y install mariadb-server mariadb-client
+```
+
+Install phpmyadmin
+```
+ sudo apt install phpmyadmin
+```
 
 If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed phpmyadmin, so you have to add the repository manually:
   ```
  sudo add-apt-repository ppa:phpmyadmin/ppa
  sudo apt update
- sudo apt install ruby ruby-dev grunt mariadb-server phpmyadmin
+ sudo apt install phpmyadmin
   ```
 
 If php admin has errors, just run:
