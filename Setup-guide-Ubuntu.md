@@ -100,7 +100,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
 
 6. **Setup Apache**:
   ```
-  sudo ln -s <absolute path to the symfony public directory> /var/www/catroweb
+  sudo ln -s ~/Catroweb-Symfony/public /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
   ```
    Edit the catroweb.conf file
