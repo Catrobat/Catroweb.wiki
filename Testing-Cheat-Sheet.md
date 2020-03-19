@@ -5,7 +5,7 @@ Always clear the test cache before starting the tests!
 
 |command|description |
 | ---- | ---- |
-|google-chrome-stable --headless --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222 | Starts Headless Chrome |
+|google-chrome-stable --headless --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222 --disable-gpu | Starts Headless Chrome |
 |bin/phpspec run | Start all phpspec tests |
 |bin/phpspec run <path> | Start a specific phpspec file |
 |bin/phpunit tests | Start all phpUnit tests |
