@@ -70,22 +70,29 @@ This will start up the following containers:
     - Username: root
     - Password: root
 
+## Running Catroweb test in Docker
+```bash
+cd docker
+docker-compose -f docker-compose.test.yml build
+docker-compose -f docker-compose.test.yml up
+```
+
 ## Testing
 
 * #### phpspec:
     ```bash
-    docker exec -it app.catroweb.dev bin/phpspec run
+    docker exec -it app.catroweb.test bin/phpspec run
     ```
 
 * #### phpUnit:
     ```bash
-    docker exec -it app.catroweb.dev bin/phpunit tests
+    docker exec -it app.catroweb.test bin/phpunit tests
     ```
 
 * #### behat:
     ```bash
-    docker exec -it app.catroweb.dev sh docker/app/prepare-test-env.sh
-    docker exec -it app.catroweb.dev bin/behat
+    docker exec -it app.catroweb.test sh docker/app/prepare-test-env.sh
+    docker exec -it app.catroweb.test bin/behat
     ```
 
 * #### manual:
@@ -103,12 +110,6 @@ This will start up the following containers:
     docker exec -it app.catroweb.dev rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
     ```
 
-## Running Catroweb test in Docker
-```bash
-cd docker
-docker-compose -f docker-compose.test.yml build
-docker-compose -f docker-compose.test.yml up
-```
 
 ## Docker commands
 
