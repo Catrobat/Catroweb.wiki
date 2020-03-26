@@ -70,6 +70,22 @@ This will start up the following containers:
     - Username: root
     - Password: root
 
+* #### manual testing:
+    For manual testing add a line to your host file: \
+    `` localhost catroweb `` \
+    and run these commands in the app.catroweb.dev container: \
+    ```bash
+    docker exec -it app.catroweb.dev php bin/console catrobat:reset --hard
+    ```
+    Then you can open catroweb in your browser with http://catroweb:8080
+
+    If you have a timeout while executing the reset or if the execution is very slow in general,
+    you can deactivate xdebug in the container just execute:
+    ```
+    docker exec -it app.catroweb.dev rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
+    ```
+
+
 ## Running Catroweb test in Docker
 ```bash
 cd docker
@@ -95,20 +111,6 @@ docker-compose -f docker-compose.test.yml up
     docker exec -it app.catroweb.test bin/behat
     ```
 
-* #### manual:
-    For manual testing add a line to your host file: \
-    `` localhost catroweb `` \
-    and run these commands in the app.catroweb.dev container: \
-    ```bash
-    docker exec -it app.catroweb.dev php bin/console catrobat:reset --hard
-    ```
-    Then you can open catroweb in your browser with http://catroweb:8080
-
-    If you have a timeout while executing the reset or if the execution is very slow in general,
-    you can deactivate xdebug in the container just execute:
-    ```
-    docker exec -it app.catroweb.dev rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
-    ```
 
 
 ## Docker commands
