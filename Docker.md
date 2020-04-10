@@ -95,11 +95,6 @@ docker-compose -f docker-compose.test.yml up
 
 ## Testing
 
-* #### phpspec (outdated):
-    ```bash
-    docker exec -it app.catroweb.test bin/phpspec run
-    ```
-
 * #### phpUnit:
     ```bash
     docker exec -it app.catroweb.test bin/phpunit tests
