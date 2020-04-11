@@ -4,8 +4,9 @@
 ```
 bin/console cache:clear --env=test
 ```
----
+For testing with docker, there is a [testing container](https://github.com/Catrobat/Catroweb-Symfony/wiki/Docker#running-catroweb-test-in-docker) available. 
 
+---
 For our project we use three **different Test suites**. PhpSpec, PhpUnit and Behat ([Tutorial](http://behat.org/en/latest/guides.html)). ---
 - **PhpUnit**
   - Unit tests. Files are in "tests/phpUnit/..."
