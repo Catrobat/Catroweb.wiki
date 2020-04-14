@@ -9,16 +9,47 @@
 - [Docker commands](#docker-commands)
 - [Docker in phpStorm](#docker-in-phpstorm)
 
+# Installation
 
 ## Install docker
-To install docker engine - community on your machine visit the official docker website:
-<https://docs.docker.com/install/>
-Then just choose your operating system in the menu on the left side and follow the instructions.
-\
-If you are using docker on Linux look at this link for steps post install: <https://docs.docker.com/install/linux/linux-postinstall/>
-\
-Additionally if you have docker running inside a virtual machine keep in mind that you have enough disk space.
+
+**Note:** Keep in mind that **you need enough disk space**.
 We tested it on a Ubuntu 18 virtual machine with 30GB of space.
+
+### LINUX 
+* **Install the Docker community engine** from the [official docker website](https://docs.docker.com/install).
+Just choose your operating system in the menu on the left side and follow the instructions.
+
+* If you are using docker on Linux take a look at the [**post install instructions**](https://docs.docker.com/install/linux/linux-postinstall).
+
+### WINDOWS 10 PRO
+
+* Enable HYPER-V in the windows features and reboot
+* Get and install Docker from [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
+  Make sure Linux containers are used and then reboot
+* You might wanna create your docker id for docker hub and log in (not sure if necessary)
+
+
+## Install Git (if you haven't already)
+
+### Linux 
+
+* `sudo apt-get install git`
+
+### Windows
+
+* Install git from [git-scm](https://git-scm.com/download/win). 
+
+**Important:** Make sure to checkout Unix style line endings and also commit with Unix style line endings. (Else our docker container will not build/run). Gitscm asks you in the installation process. Else you need to modify git manually before checking out the repository. (``)
+
+## Checkout the Catroweb Project
+
+* `git clone https://github.com/Catrobat/Catroweb-Symfony`
+
+You might want to use your own fork instead. Add as many remotes as you need. For a how-to git checkout another tutorial.
+
+* Optionally: you could just add the project directly via PHPStorm - "get project from version control"
+
 
 
 ## Introduction to Catroweb with docker
@@ -70,30 +101,36 @@ This will start up the following containers:
     - Username: root
     - Password: root
 
-* #### manual testing:
-    For manual testing add a line to your host file: \
-    `` localhost catroweb `` \
-    and run these commands in the app.catroweb.dev container: \
-    ```bash
-    docker exec -it app.catroweb.dev php bin/console catrobat:reset --hard
-    ```
-    Then you can open catroweb in your browser with http://catroweb:8080
+    credentials for test db:
+    - Server: db.catroweb.test
+    - Username: root
+    - Password: root
 
-    If you have a timeout while executing the reset or if the execution is very slow in general,
-    you can deactivate xdebug in the container just execute:
+* ### Developing and testing should work similarly to a native project. Just run the commands via docker:
+
+    - Just run the commands via docker: 
+    ```bash
+    docker exec -it app.catroweb php bin/console catrobat:reset --hard
+    ```
+    
+    - You can open the catroweb website in your browser with http://localhost:8080
+
+#### Notes:
+    - If you have a timeout while executing the reset or if the execution is very slow in general,
+    you can deactivate xdebug in the container - just execute:
     ```
     docker exec -it app.catroweb.dev rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
     ```
 
 
-## Running Catroweb test in Docker
+## Running a reduced container containing only testing tools. (Used by CI)
 ```bash
 cd docker
 docker-compose -f docker-compose.test.yml build
 docker-compose -f docker-compose.test.yml up
 ```
 
-## Testing
+## Testing (for more details checkout the testing wiki)
 
 * #### phpUnit:
     ```bash
@@ -102,49 +139,56 @@ docker-compose -f docker-compose.test.yml up
 
 * #### behat:
     ```bash
-    docker exec -it app.catroweb.test sh docker/app/prepare-test-env.sh
     docker exec -it app.catroweb.test bin/behat
     ```
-
-
 
 ## Docker commands
 
 - see all the running container
-```bash
-docker ps -a
-```
-Here you can also lookup the container id
+  ```bash
+  docker ps -a
+  ```
+  Here you can also look up the container id
 - stop one container
-```bash
-docker stop CONTAINER_ID
-```
+  ```bash
+  docker stop CONTAINER_ID
+  ```
 - stop all running container
-```bash
-docker stop $(docker ps -q)
-```
+  ```bash
+  docker stop $(docker ps -q)
+  ```
 - remove all stopped containers
-```bash
-docker container prune
-```
+  ```bash
+  docker container prune
+  ```
 - delete all docker resources that are not used currently
-```bash
-docker system prune
-```
+  ```bash
+  docker system prune
+  ```
 - execute command inside container
-```bash
-docker exec -it CONTAINER_ID COMMAND
-```
-for example open a bash console inside a container
-```bash
-docker exec -it CONTAINER_ID bash
-```
+  ```bash
+  docker exec -it CONTAINER_ID COMMAND
+  ```
+  for example, open a bash console inside a container
+  ```bash
+  docker exec -it CONTAINER_ID bash
+  ```
+- copy something from the container to the host.
+  ```bash
+  docker cp CONTAINER_ID:PATH_IN_CONTAINER PATH_ON_HOSTeens
+  ```
+  E.g. copy screens. (screens dir must exist!)
+  ```bash
+  docker cp app.catroweb/var/www/catroweb/tests/testreports/screens ~/screens
+  ```
 
 ## Docker in phpStorm
 
-In phpStorm open the edit Run/Debug configuration window (Menu -> Run -> Edit Configurations...)
-Press on the + symbol then on Docker -> Docker-compose
-Add the docker/docker-compose.dev.yml file
+* In phpStorm open the edit Run/Debug configuration window (Menu -> Run -> Edit Configurations...)
+* Press on the + symbol then on Docker -> Docker-compose
+* Add the docker/docker-compose.dev.yml file
+* optional: use --force-build option
+* Note for Windows users: if the server can't be autodetected check your Dockerconfig. You must "Expose daemon on tcp://localhost/2375 without tls"
 
-With the configuration you can build and run the containers directly from phpStorm.
-You can then use the docker menu on the bottom of phpStorm to look at the logs, execute commands.
+With this configuration, you can build and run the containers directly from phpStorm.
+You can then use the docker menu on the bottom of phpStorm to look at the logs or execute commands.
