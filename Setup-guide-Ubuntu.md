@@ -159,5 +159,6 @@ to look like this:
 8. Go to the root of the project & and generate the ssh keys and set the **permissions**:
  
   ```
+  sh ./docker/app/init-jwt-config.sh
   sh ./docker/app/set-test-permissions.sh
   ```
