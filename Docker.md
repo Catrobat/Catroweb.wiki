@@ -28,6 +28,8 @@ Just choose your operating system in the menu on the left side and follow the in
 * Get and install Docker from [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
   Make sure Linux containers are used and then reboot
 * You might wanna create your docker id for docker hub and log in (not sure if necessary)
+* Enable "Expose daemon on tcp://localhost/2375 without tls" in the docker settings if you plan to build the container in PhpStorm.
+* Info: make sure to use gitbash or something similar to run shell scripts. You can configure it as your defualt cli in the phpstorm settings too.
 
 
 ## Install Git (if you haven't already)
@@ -40,7 +42,7 @@ Just choose your operating system in the menu on the left side and follow the in
 
 * Install git from [git-scm](https://git-scm.com/download/win). 
 
-**Important:** Make sure to checkout Unix style line endings and also commit with Unix style line endings. (Else our docker container will not build/run). Gitscm asks you in the installation process. Else you need to modify git manually before checking out the repository. (``)
+**Important:** Make sure to checkout **Unix style line endings** and also commit with Unix style line endings. (Else our docker container will not build/run). Gitscm asks you in the installation process. Else you need to modify git manually before checking out the repository. (``)
 
 ## Checkout the Catroweb Project
 
@@ -51,31 +53,33 @@ You might want to use your own fork instead. Add as many remotes as you need. Fo
 * Optionally: you could just add the project directly via PHPStorm - "get project from version control"
 
 
-
 ## Introduction to Catroweb with docker
 In this section we discuss the general usage of docker and what docker does.
 \
 Docker is a tool that makes it easy to run complex applications (like Catroweb) on different operating systems.
-This is accomplished by bundling the application into container. Every container can be imagined as a virtual machine.
+This is accomplished by bundling the application into a container. Every container can be imagined as a virtual machine.
 We specifically use docker-compose which automatically bundles different services each into one container.
 
 #### Catroweb needs 3 services for development purposes:
-- The application itself which is the container with the name app.catroweb.dev, which runs ubuntu with the whole catroweb code.
-  This container has shared folders with the host (so folders where changes are synchronised with the container):
+- The application itself is the container with the name app.catroweb.dev, which runs ubuntu with the whole catroweb code.
+  This container has **shared folders** with the host (so folders where changes are synchronized with the container):
     - src
     - tests (because this is shared you can view the testreport screens on the host)
     - translations
     - templates
+  If you change these files on the host or container you must **NOT REBUILD** the container! :)
+  Only rebuild the container if changes to con
 - One MariaDB which runs with the name db.catroweb.dev
 - And a phpMyAdmin container with the name phpmyadmin.catroweb.dev
 
 #### Order
-These services are started in a specific order. First it deploys the *MariaDB* then it starts *phpMyAdmin* and finally *app*.
-The App service waits for mariadb to successfully creating the database before migrating via doctrine.
-When the migration finishes successfully, the apache2 server in the app container is started and listens to the 8080 port on the host.
-At the end of this guide are some helpful commands for docker: [Docker commands](#docker-commands)
-\
-Below are some helpful links if you want to dive deeper into docker or just google it:
+The services are started in a specific order. First, it deploys *MariaDB* then it starts *phpMyAdmin* and finally the *app*.
+The App service waits for MariaDB to successfully create the database before migrating via doctrine.
+When the migration finishes successfully, the apache2 server in the app container is started and listens to the 8080 port on the host. 
+
+At the end of this guide are some **helpful commands for docker**: [Docker commands](#docker-commands)
+
+And here are some **helpful links** if you want to dive deeper into docker or just google it:
 - <https://docs.docker.com>
 - <https://acadgild.com/blog/what-is-docker-container-an-introduction>
 
@@ -137,9 +141,20 @@ This will start up the following containers:
     - If you have a timeout while executing the reset or if the execution is very slow in general,
     you can deactivate xdebug in the container - just execute:
     ```
-    docker exec -it app.catroweb.dev rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
+    docker exec -it app.catroweb rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
     ```
 
+## Testing (for more details checkout the testing wiki)
+
+* #### phpUnit:
+    ```bash
+    docker exec -it app.catroweb bin/phpunit tests
+    ```
+
+* #### behat:
+    ```bash
+    docker exec -it app.catroweb bin/behat
+    ```
 
 ## Running a reduced container containing only testing tools. (Used by CI)
 ```bash
@@ -147,18 +162,6 @@ cd docker
 docker-compose -f docker-compose.test.yml build
 docker-compose -f docker-compose.test.yml up
 ```
-
-## Testing (for more details checkout the testing wiki)
-
-* #### phpUnit:
-    ```bash
-    docker exec -it app.catroweb.test bin/phpunit tests
-    ```
-
-* #### behat:
-    ```bash
-    docker exec -it app.catroweb.test bin/behat
-    ```
 
 ## Docker commands
 
