@@ -88,11 +88,19 @@ docker-compose -f docker-compose.dev.yml up -d
 ```
 
 This will start up the following containers:
-- #### Apache, PHP with the catroweb source
-    on Port 8080
+- #### Apache, PHP with the catroweb source on Port 8080
 
+    - dev env: http://localhost:8080/
+    - test env: http://localhost:8080/index_test.php/
+ 
 - #### MariaDB
+
+   We have 2 databases - catroweb_dev + catroweb_test
+
 - #### Chrome
+   Used in behat tests. No need to manually start chrome headless anymore. Yay.
+
+
 - #### phpMyAdmin
     <http://localhost:8081> to open to phpMyAdmin
 
@@ -114,6 +122,16 @@ This will start up the following containers:
     ```
     
     - You can open the catroweb website in your browser with http://localhost:8080
+
+    - To use all IntelliSense features, like code completion, etc. we need to have access to the libraries (vendor + node_modules). Since those directories are used during the build process we can't use a shared volume.
+
+       -- Option A: copy the libraries from the container to the host. Run from the project root:
+         ```
+            sh docker/app/import-container-libraries.sh
+         ```
+         Be patient. This command might take a minute or two ;)
+
+       -- Option B: run composer install and npm on the host (if you have it on your system anyway)
 
 #### Notes:
     - If you have a timeout while executing the reset or if the execution is very slow in general,
