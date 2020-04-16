@@ -6,14 +6,14 @@
 2. Update the `php.ini` files (make sure to use the correct php version!):
 
    * CLI:
-    for debugging in the command line (e.g tests), you have to update the `/etc/php/7.3/cli/php.ini` file.
+    for debugging in the command line (e.g tests), you have to update the `/etc/php/7.4/cli/php.ini` file.
     Append the following snippet at the end of the file
     ```
     [xdebug]
     xdebug.remote_enable=1
     ````
    * APACHE:
-    for debugging, while browsing the localhost, you have to update the `/etc/php/7.3/apache2/php.ini` file.
+    for debugging, while browsing the localhost, you have to update the `/etc/php/7.4/apache2/php.ini` file.
     Append the following snippet at the end of the file
     ```
     [xdebug]
