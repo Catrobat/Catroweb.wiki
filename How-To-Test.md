@@ -59,6 +59,11 @@ The PHP coding standard can be tested with **PHPCheckStyle**:
   (please adjust it to your own installation!) 
   The HTML report can be found in /Catroweb-Symfony/style-report/
 
+Or fix your code style with:
+  ```
+  bin/php-cs-fixer fix --allow-risky=yes --verbose --format=txt
+  ```
+
 ---
 #### Additional Configurations:
 In the project, you can find the two files _phpspec.yml.dist_ and _behat.yml.dist_. Copy this files and rename it to phpspec.yml and behat.yml. These two new files will be only local and only available for you, so you can modify them as much as you want. To use standard setting just leave this files untouched. 
