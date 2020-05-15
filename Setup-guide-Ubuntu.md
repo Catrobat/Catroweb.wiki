@@ -18,7 +18,7 @@ sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
-sudo apt install ruby ruby-dev grunt pigz
+sudo apt install grunt
 sudo apt upgrade
   ```
 
@@ -49,18 +49,12 @@ If php admin has errors, just run:
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-At the moment use: In the future: https://github.com/sass/sassc-ruby#readme
-  ```
-  sudo gem install sass
-  ```
-Not now!!! but hopefully in the future: https://github.com/sass/sassc-ruby#readme
-
-
-Installing NPM and newest version of node
+Installing NPM, sass and newest version of node
 ```
 sudo apt install npm
 npm install -g n
 n stable
+npm install -g sass
 ```
 If you get permission errors run the following command and try again
 ```
