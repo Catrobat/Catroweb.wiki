@@ -8,8 +8,11 @@ ssh username@host
   ```
   sudo apt update
   sudo apt upgrade
-  sudo apt install php7.3-common php7.3-ldap php7.3-cli php7.3-curl php7.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php7.3-fpm php7.3-mysql npm grunt mariadb-server php7.3-gd php7.3-zip
+  sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php7.4-fpm php7.4-mysql npm grunt mariadb-server php7.4-gd php7.4-zip
   sudo apt autoremove 
+  npm install -g n
+  n stable
+  npm install -g sass
   ```
 
 3. Configure and **set up MariaDb** + DB. 
