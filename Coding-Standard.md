@@ -1,34 +1,24 @@
 # Catroweb Coding Standard
 
-### PHP
-- For Php we use this  Coding Standard ([click here](https://confluence.catrob.at/display/CATWEB/Coding+Standard)).
+### PHP (Symfony settings with a few overrrides)
+- use snake_case
+- `bin/php-cs-fixer fix --dry-run --allow-risky=yes --verbose --format=txt` to test
+- `bin/php-cs-fixer fix --allow-risky=yes --verbose --format=txt` to automatically try to fix the problems
 
-- This standard can be tested with **PHPCheckStyle**:
- (more info in the _HowTo testing_ section)
-  ```
-      bin/console phpcheckstyle
-  ```
+### Javascript (NPM Standard)
+- use camelCase
+- run `npm run test` to test
+- run `npm run fix` to automatically try to fix the problems
 
----
-### Javascript
+### SASS / CSS 
+- `npm run test-style` to test
+- `npm run fix-style` to automatically try to fix the problems
 
----
-### SASS / CSS
-- use the **hyphens naming convention** for **classes** and **id**s 
-_Example:_
-  ```
-  <div  class="default-wrapper"  id="program-wrapper-of-death"></div>
-  ```
-- **avoid names** that could be **used in libraries** 
--  **css selectors** should be more **specific** than just .base 
-_Selector Example:_
-  ```
-  div#wrapper .container > .program
-  {
-    background-color: red;
-  }
-  ```
 
 ### Additional information:
-- All scss/js files have to be in the assets folder. Do not create/move them directly to the public folder.
-This should be done via grunt. 
+- All .scss, .js (and image) files should be in the assets folder. <br>
+Do not create/move them directly to the public folder. This is done automatically by our task runner 'Grunt'. 
+
+- For more details feel free to look up the config files in the project if necessary.
+
+- The Continuous Integration system will automatically check your code Style on every Pull Request. But it will not fix it.
