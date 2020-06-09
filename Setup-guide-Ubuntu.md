@@ -16,7 +16,7 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo add-apt-repository ppa:ondrej/php 
 sudo apt update
-sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
+sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug
 sudo apt install apache2
 sudo apt install grunt
 sudo apt upgrade
