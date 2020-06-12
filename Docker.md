@@ -138,8 +138,8 @@ This will start up the following containers:
        -- Option B: run composer install and npm on the host (if you have it on your system anyway)
 
 #### Notes:
-    - If you have a timeout while executing the reset or if the execution is very slow in general,
-    you can deactivate xdebug in the container - just execute:
+- If you have a timeout while executing the reset or if the execution is very slow in general,
+you can deactivate xdebug in the container - just execute:
     ```
     docker exec -it app.catroweb rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
     ```
