@@ -33,12 +33,27 @@ Just try to rerun the failed tests again.
 
 **Note**:  When running behat tests; make sure to define the suite when you are checking a specific feature. The test will be way much faster, since not every hook from every suite must be executed. Just from that one suite.
 ```
-bin/behat -s admin tests/behat/features/admin/xx.feature
+bin/behat -s web-admin tests/behat/features/admin/xx.feature
 ```
 instead of
 ```
 bin/behat tests/behat/features/admin/xx.feature
 ```
+**Suites:**
+  - api
+  - api-deprecated
+  - web-admin
+  - web-authentication
+  - web-gamejam
+  - web-general
+  - web-notifications
+  - web-profile
+  - web-project-details
+  - web-project-details-2
+  - web-project-details-3
+  - web-project-loader
+  - web-search
+  - web-top-bar
 
 **Note**: Some behat tests might just fail because of timing issues. At the end just rerun the failed tests with
 ```
