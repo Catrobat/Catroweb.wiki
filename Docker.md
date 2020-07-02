@@ -202,6 +202,11 @@ docker-compose -f docker-compose.test.yml up
   ```bash
   docker cp app.catroweb/var/www/catroweb/tests/testreports/screens ~/screens
   ```
+## Docker-compose commands
+ - Show logs
+   ```bash
+   docker-compose -f docker-compose.dev.yml logs
+   ```
 
 ## Docker in phpStorm
 
