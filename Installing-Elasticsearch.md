@@ -1,9 +1,11 @@
 # Configure Elasticsearch on Ubuntu 18.04
-### Prerequisites
-You should have openJDK 11 installed on your machine.
 
+For questions contact **jack.shahhoud@gmail.com**
 
 ***
+
+### Prerequisites
+You should have openJDK 11 installed on your machine.
 
 ### Installing Elasticsearch
 1. Add the public GPG key to APT
