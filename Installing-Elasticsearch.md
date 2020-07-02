@@ -1,11 +1,11 @@
 # Configure Elasticsearch on Ubuntu 18.04
 
-For questions contact **jack.shahhoud@gmail.com**
-
 ***
 
 ### Prerequisites
 You should have openJDK 11 installed on your machine.
+
+***
 
 ### Installing Elasticsearch
 1. Add the public GPG key to APT
@@ -29,3 +29,9 @@ You should have openJDK 11 installed on your machine.
 
 ### FOSElasticaBundle
   - Run `php bin/console fos:elastica:populate` for creating indexes and `php bin/console fos:elastica:reset` for resetting indexes.
+
+
+***
+
+
+For questions contact **jack.shahhoud@gmail.com**
