@@ -11,9 +11,6 @@ For our project we use three **different Test suites**. PhpSpec, PhpUnit and Beh
 - **PhpUnit**
   - Unit tests. Files are in "tests/phpUnit/..."
   - ```bin/phpunit tests```
-- **PhpSpec**
-  - Specification tests. Files are in "tests/PhpSpec/specs/Catrobat/..."
-  - ```bin/phpspec run```
 - **Behat**
   - Our main test suite. Files are in "tests/behat/features/..."
   - if tests fail:  
