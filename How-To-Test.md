@@ -64,14 +64,6 @@ This will just execute the failed tests again.
 After successfully testing your code please apply the Style check tests.  
 
 - **PHP:**
-The PHP coding standard can be tested with **PHPCheckStyle**:
-  ```
-  bin/console phpcheckstyle
-  ```
-  (please adjust it to your own installation!) 
-  The HTML report can be found in /Catroweb-Symfony/style-report/
-
-Or fix your code style with:
   ```
   bin/php-cs-fixer fix --allow-risky=yes --verbose --format=txt
   ```
