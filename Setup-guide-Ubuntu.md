@@ -84,12 +84,12 @@ sudo chown -R $(whoami) /usr/local
   git config --global user.name "user_name"
   git config --global user.email "email_id"
   ```
-4. Go to https://github.com/Catrobat/Catroweb-Symfony.git and fork the repository
+4. Go to https://github.com/Catrobat/Catroweb and fork the repository
 5. **Setup Catroweb**:
   ```
   git clone <your-forked-repo>
-  cd Catroweb-Symfony
-  git remote add catroweb https://github.com/Catrobat/Catroweb-Symfony.git
+  cd Catroweb
+  git remote add catroweb https://github.com/Catrobat/Catroweb.git
   git checkout develop
   git pull catroweb develop
   curl -sS https://getcomposer.org/installer | php
@@ -106,7 +106,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
 
 6. **Setup Apache**:
   ```
-  sudo ln -s ~/Catroweb-Symfony/public /var/www/catroweb
+  sudo ln -s ~/Catroweb/public /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
   ```
    Edit the catroweb.conf file
