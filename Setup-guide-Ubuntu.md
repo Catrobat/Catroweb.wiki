@@ -94,14 +94,6 @@ sudo chown -R $(whoami) /usr/local
   git pull catroweb develop
   curl -sS https://getcomposer.org/installer | php
   ``` 
-  Create your local parameters.yml files based on the dist versions
-  ```
-  cp config/packages/parameters.yml.dist config/packages/parameters.yml
-  cp config/packages/test/parameters.yml.dist config/packages/test/parameters.yml
-  echo -e 'APP_ENV=dev\nSECURE_SCHEME="http"' > .env.local
-  ```
-  Update your local parameters.yml files (in config/packages, config/packages/dev/) with the one you can find [here.](https://confluence.catrob.at/display/CATWEB/Parameters)
-  !! Use your database password !!! when updating the parameters.yml file
 
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
