@@ -51,7 +51,7 @@ The login path that we added in security.yaml should also be added to the routes
 provider_name_login:
     path: /login/check-your_provider_name
 ```
-After configuring everything in yaml files you need to create  two new fileds in the User entity for storing provider id and access token.
+After configuring everything in yaml files you need to create  two new fileds and their setters and getters in the User entity for storing provider id and access token.
 Please follow the naming convetions!
 ```
 /**
