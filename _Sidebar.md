@@ -19,7 +19,7 @@
 * [Commands Cheat Sheet](https://github.com/Catrobat/Catroweb-Symfony/wiki/Symfony-Commands-Cheat-Sheet)
 * [Working with flavors](https://github.com/Catrobat/Catroweb-Symfony/wiki/Flavors)
 * [Working with Migrations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Migrations)
-* OAuth (ToDo)
+* [OAuth] (https://github.com/Catrobat/Catroweb/wiki/OAuth)
 * [Official Tutorials and Documentations](https://github.com/Catrobat/Catroweb-Symfony/wiki/Tutorials)
 * [Uploading Catrobat project in VM](https://github.com/Catrobat/Catroweb-Symfony/wiki/Uploading-a-custom-Catrobat-project-in-the-VM)
 * [Debugging with xDebug & PhpStorm](https://github.com/Catrobat/Catroweb-Symfony/wiki/Debugging-with-xDebug-&-PhpStorm)
