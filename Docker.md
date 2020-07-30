@@ -4,8 +4,8 @@
 - [Install Docker](#install-docker)
 - [Introduction to Catroweb with docker](#introduction-to-catroweb-with-docker)
 - [Running Catroweb dev](#running-catroweb-dev-in-docker)
-- [Testing](#testing)
-- [Running Catroweb test](#running-catroweb-test-in-docker)
+- [Testing](#testing-for-more-details-checkout-the-testing-wiki)
+- [Running Catroweb test](#running-a-reduced-container-containing-only-testing-tools-used-by-ci)
 - [Docker commands](#docker-commands)
 - [Docker in phpStorm](#docker-in-phpstorm)
 
