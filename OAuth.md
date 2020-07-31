@@ -6,7 +6,7 @@ if the provider you want to add is currently supported in HWIOAuthBundle.
 ## Configure new resource owner
 In order to configure a new resource owner you should go to the hwi_oauth.yaml file.
 
-First add under fosub properties tag the following line:
+First add under fosub properties tag add the following line:
 
 ``your_provider_name: your_provider_name_id``
 
