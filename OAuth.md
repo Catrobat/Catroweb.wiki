@@ -22,7 +22,7 @@ Then under the resource_owners tag add the following lines:
                 display: popup
                 csrf: true
 ```
-Some providers also allow to add scope as a parameter and some other parameters. If you want to check which parameters can be added for the specific provider please refer to the HWIOAuthBundle documentation or official OAuth documentation of the specific provider.
+Some providers also allow to add scope as a parameter and some other parameters. If you want to check which parameters can be added for the specific provider please refer to the HWIOAuthBundle documentation and official OAuth documentation of the specific provider.
 
 ## Configure oauth firewall
 
