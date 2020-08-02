@@ -36,6 +36,7 @@ bin/behat tests/behat/features/admin/xx.feature
   - api
   - api-deprecated
   - web-admin
+  - web-apk-generation
   - web-authentication
   - web-gamejam
   - web-general
@@ -44,6 +45,7 @@ bin/behat tests/behat/features/admin/xx.feature
   - web-project-details
   - web-project-details-2
   - web-project-details-3
+  - web-project-details-4
   - web-project-loader
   - web-search
   - web-top-bar
