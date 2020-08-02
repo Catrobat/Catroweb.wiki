@@ -20,10 +20,6 @@ For our project we use three **different Test suites**. PhpSpec, PhpUnit and Beh
    ```google-chrome-stable --headless --remote-debugging-address=0.0.0.0 --remote-debugging-port=9222 bin/behat ```
   - ```bin/behat```
 ---
-#### Tests that fail right now:
-| PhpUnit | PhpSpec | Behat    |
-| :-----: | :-----: | :---:    |
-| 0       | 0       | 8 (Admin)|
 
 **Note**: The first behat test using chrome headless might fail after clearing the cache.
 Just try to rerun the failed tests again.
