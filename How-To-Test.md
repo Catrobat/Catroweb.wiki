@@ -56,6 +56,12 @@ bin/behat --rerun
 ```
 This will just execute the failed tests again.
 
+**Note**: Behat + Mink + Chrome may result in stream read excpetion killing the whole behat test run.
+In order to prevent this (a simple solution)-> use less features per suite. It seems to be a problem with the cache of symfony within a suite.
+Maybe try a different chrome version (docker compose) or try tweaking the settings.
+Might use a different version for the dmore/chrome/driver
+
+
 ---
 #### Test your Code Sytle
 
