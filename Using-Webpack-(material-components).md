@@ -1,4 +1,4 @@
-Take a look at the official [documentation](https://material.io/develop/web)by material. However there are some additional steps which are necessary in our project.
+Take a look at the official [documentation](https://material.io/develop/web) by material. However there are some additional steps which are necessary in our project.
 
 1. Installation
 ```
