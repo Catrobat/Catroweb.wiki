@@ -1,6 +1,6 @@
-**We are using HWIOAuth bundle for the authentication of the users using OAuth2.0.**
+**We are using HWIOAuthBundle for the authentication of the users using OAuth2.0.**
 
-The HWIOAuth Bundle is already installed and configured inside our project.
+The HWIOAuthBundle is already installed and configured inside our project.
 If you want to add support for a new provider then first head to https://github.com/hwi/HWIOAuthBundle to check
 if the provider you want to add is currently supported in HWIOAuthBundle.
 ## Configure new resource owner
@@ -23,6 +23,8 @@ Then under the resource_owners tag add the following lines:
                 csrf: true
 ```
 Some providers also allow to add scope as a parameter and some other parameters. If you want to check which parameters can be added for the specific provider please refer to the HWIOAuthBundle documentation and official OAuth documentation of the specific provider.
+
+Client Secrets and ID's can be created in the developers console of the selected resource owner. You should first head to the developers console of the resource owner that you want to add and create there application. When you create the app you will get client secret and ID and these should be stored in our env file in order that they can be accessed by HWIOAuthBundle
 
 ## Configure oauth firewall
 
