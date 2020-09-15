@@ -1,5 +1,7 @@
 # Catroweb Coding Standard
 
+A project should look like it was written by only one developer. **Consistency** and clean code style significantly improve the readability and hence the maintainability of code. The exact code style does not matter. In the Catroweb project, we mainly use de default industry standards:
+
 ### PHP (Symfony settings with a few overrrides)
 - use snake_case
 - `bin/php-cs-fixer fix --dry-run --allow-risky=yes --verbose --format=txt` to test
