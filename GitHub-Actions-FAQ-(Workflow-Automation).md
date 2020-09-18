@@ -1,5 +1,3 @@
-# GitHub Actions FAQ
-
 ### What are GitHub Actions, and why should you use it?
 [GitHub Actions](https://github.com/features/actions) are a service provided by [GitHub](https://github.com/), available for every repository on GitHub, to **automate any workflow during the software development life cycle**. GitHub Actions are optimized to work with GitHub repositories and GitHub events. Besides, the feedback is directly integrated into the GitHub web-interface.
 
