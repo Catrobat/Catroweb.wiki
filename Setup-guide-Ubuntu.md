@@ -75,9 +75,7 @@ sudo chown -R $(whoami) /usr/local
   git config --global user.name "user_name"
   git config --global user.email "email_id"
   ```
-5. Go to https://github.com/Catrobat/Catroweb and fork the repository
-
-6. Install elasticsearch:
+5. Install **elasticsearch**:
 ```
 sudo apt install openjdk-8-jre-headless
 sudo apt install python2
@@ -97,6 +95,9 @@ And for autostart on your system:
 sudo /bin/systemctl enable elasticsearch.service
 
 ```
+6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
+
+
 7. **Setup Catroweb**:
   ```
   git clone <your-forked-repo>
