@@ -23,7 +23,6 @@ echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
 eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 brew install gcc
 brew install grunt
-sudo /bin/systemctl daemon-reload
 
   ```
 
