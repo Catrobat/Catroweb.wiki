@@ -75,8 +75,29 @@ sudo chown -R $(whoami) /usr/local
   git config --global user.name "user_name"
   git config --global user.email "email_id"
   ```
-4. Go to https://github.com/Catrobat/Catroweb and fork the repository
-5. **Setup Catroweb**:
+5. Go to https://github.com/Catrobat/Catroweb and fork the repository
+
+6. Install elasticsearch:
+```
+sudo apt install openjdk-8-jre-headless
+sudo apt install python2
+
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb
+wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb.sha512
+shasum -a 512 -c elasticsearch-6.8.13.deb.sha512 
+sudo dpkg -i elasticsearch-6.8.13.deb
+sudo systemctl start elasticsearch.service
+```
+Check if it works with: 
+```
+curl -X GET "localhost:9200/?pretty"
+```
+And for autostart on your system:
+```
+sudo /bin/systemctl enable elasticsearch.service
+
+```
+7. **Setup Catroweb**:
   ```
   git clone <your-forked-repo>
   cd Catroweb
@@ -95,7 +116,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
   grunt
   ```
 
-6. **Setup Apache** :
+8. **Setup Apache** :
   ```
   sudo ln -s PATH/TO/YOUR/PUBLIC/FOLDER /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
@@ -131,9 +152,9 @@ to look like this:
   sudo service apache2 restart
   ```
   
-7.  We test with Headless Chrome, so **install Google Chrome** from [here.](https://www.google.com/intl/deSet permissions gALL/chrome/)
+9.  We test with Headless Chrome, so **install Google Chrome** from [here.](https://www.google.com/intl/deSet permissions gALL/chrome/)
 
-8. Go to the root of the project & and generate the ssh keys and set the **permissions**:
+10. Go to the root of the project & and generate the ssh keys and set the **permissions**:
  
   ```
   sh ./docker/app/init-jwt-config.sh
