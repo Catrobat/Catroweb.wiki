@@ -73,12 +73,7 @@ sudo chown -R $(whoami) /usr/local
   ```
   Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
 
-4. **Setup git** name and email:
-  ```
-  git config --global user.name "user_name"
-  git config --global user.email "email_id"
-  ```
-5. Install **elasticsearch**:
+4. Install **elasticsearch**:
 ```
 sudo apt install openjdk-8-jre-headless
 
@@ -96,6 +91,13 @@ And for autostart on your system:
 ```
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
+
+5. **Setup git** name and email:
+  ```
+  git config --global user.name "user_name"
+  git config --global user.email "email_id"
+  ```
+
 
 ```
 6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
