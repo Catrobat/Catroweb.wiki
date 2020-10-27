@@ -16,12 +16,15 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext git curl php-xdebug
 sudo apt install apache2
+sudo apt install python2
 sudo apt install ruby
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
 eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 brew install gcc
 brew install grunt
+sudo /bin/systemctl daemon-reload
+
   ```
 
 
@@ -78,7 +81,6 @@ sudo chown -R $(whoami) /usr/local
 5. Install **elasticsearch**:
 ```
 sudo apt install openjdk-8-jre-headless
-sudo apt install python2
 
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb
 wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb.sha512
