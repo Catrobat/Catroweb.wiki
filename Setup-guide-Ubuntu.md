@@ -12,48 +12,39 @@ sudo do-release-upgrade
 _(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)_
 _Follow the installation guide (several times pressing y)_
 
-2. **Install**: 
+2. **Install Prerequisites**: 
   ```
-sudo add-apt-repository ppa:ondrej/php 
-sudo apt update
 sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext git curl php-xdebug
 sudo apt install apache2
-sudo apt install grunt
-sudo apt upgrade
+sudo apt install ruby
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
+eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
+brew install gcc
+brew install grunt
   ```
 
-Install newest version of mariadb:
-https://computingforgeeks.com/install-mariadb-10-on-ubuntu-18-04-and-centos-7/
+
+3. **Install MariaDB and phpMyAdmin**:
+
 ```
-sudo apt-get install software-properties-common
-sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
-sudo add-apt-repository "deb [arch=amd64,arm64,ppc64el] http://mariadb.mirror.liquidtelecom.com/repo/10.4/ubuntu $(lsb_release -cs) main"
-sudo apt update
-sudo apt -y install mariadb-server mariadb-client
+sudo apt install mariadb-server
+sudo mysql_secure_installation
+sudo apt install mariadb-client
 ```
 
-Install phpmyadmin
+Install phpmyadmin (***Important:*** mark apache2 with space to * otherwise it is not checked!!!)
 ```
- sudo apt install phpmyadmin
+sudo apt install phpmyadmin
 ```
 
-If you are using Ubuntu 19.10: Due to security reasons Ubuntu 19.10 has removed phpmyadmin, so you have to add the repository manually:
-  ```
- sudo add-apt-repository ppa:phpmyadmin/ppa
- sudo apt update
- sudo apt install phpmyadmin
-  ```
-
-If php admin has errors, just run:
+If phpmyadmin has errors, just run:
 ```
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-Installing NPM, sass and newest version of node
+Installing  sass and newest version of node
 ```
-sudo apt install npm
-npm install -g n
-n stable
 npm install -g sass
 ```
 If you get permission errors run the following command and try again
@@ -106,7 +97,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
 
 6. **Setup Apache**:
   ```
-  sudo ln -s ~/Catroweb/public /var/www/catroweb
+  sudo ln -s PATH/TO/YOUR/PUBLIC/FOLDER /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
   ```
    Edit the catroweb.conf file
@@ -146,5 +137,5 @@ to look like this:
  
   ```
   sh ./docker/app/init-jwt-config.sh
-  sh ./docker/app/set-test-permissions.sh
+  sh ./docker/app/set-permissions.sh
   ```
