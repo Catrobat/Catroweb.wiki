@@ -92,6 +92,7 @@ curl -X GET "localhost:9200/?pretty"
 ```
 And for autostart on your system:
 ```
+sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
 
 ```
