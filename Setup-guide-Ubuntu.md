@@ -156,7 +156,12 @@ to look like this:
   sudo service apache2 restart
   ```
   
-9.  We test with Headless Chrome, so **install Google Chrome** from [here.](https://www.google.com/intl/deSet permissions gALL/chrome/)
+9.  Install **Google Chrome** for testing
+```
+sudo apt install gdebi-core wget
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+sudo gdebi google-chrome-stable_current_amd64.deb
+```
 
 10. Go to the root of the project & and generate the ssh keys and set the **permissions**:
  
