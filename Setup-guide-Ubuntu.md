@@ -91,6 +91,7 @@ And for autostart on your system:
 ```
 sudo /bin/systemctl daemon-reload
 sudo /bin/systemctl enable elasticsearch.service
+```
 
 5. **Setup git** name and email:
   ```
@@ -98,8 +99,6 @@ sudo /bin/systemctl enable elasticsearch.service
   git config --global user.email "email_id"
   ```
 
-
-```
 6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
 
 
