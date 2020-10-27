@@ -33,7 +33,10 @@ sudo mysql_secure_installation
 sudo apt install mariadb-client
 ```
 
-Install phpmyadmin (***Important:*** mark apache2 with space to * otherwise it is not checked!!!)
+Install phpmyadmin
+- db/phpmyadmin settings + db creation:  
+   - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
+   - choose dbconfig yes
 ```
 sudo apt install phpmyadmin
 ```
@@ -43,7 +46,7 @@ If phpmyadmin has errors, just run:
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-Installing  sass and newest version of node
+Installing  sass 
 ```
 npm install -g sass
 ```
@@ -54,9 +57,6 @@ sudo chown -R $(whoami) /usr/local
 
 3. Configure and **set up MariaDb and Phpmyadmin**: 
  
-- db/phpmyadmin settings + db creation:  
-   - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
-   - choose dbconfig yes
   ```
   sudo phpenmod mbstring
   sudo systemctl restart apache2
@@ -95,7 +95,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
   grunt
   ```
 
-6. **Setup Apache**:
+6. **Setup Apache** :
   ```
   sudo ln -s PATH/TO/YOUR/PUBLIC/FOLDER /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
