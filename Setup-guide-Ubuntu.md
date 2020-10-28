@@ -72,7 +72,7 @@ sudo chown -R $(whoami) /usr/local
   ```
   Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
 
-4. Install **elasticsearch**:
+4. Install **elasticsearch** (Foselastica is currently only supporting version < 7):
 ```
 sudo apt install openjdk-8-jre-headless
 
