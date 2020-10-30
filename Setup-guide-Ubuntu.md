@@ -108,14 +108,14 @@ sudo /bin/systemctl enable elasticsearch.service
   git remote add catroweb https://github.com/Catrobat/Catroweb.git
   git checkout develop
   git pull catroweb develop
-  curl -sS https://getcomposer.org/installer | php
+  sudo apt install composer
   ``` 
 
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
   npm install
   npm install grunt
-  php composer.phar install
+  composer install
   php bin/console catrobat:reset --hard
   grunt
   ```
