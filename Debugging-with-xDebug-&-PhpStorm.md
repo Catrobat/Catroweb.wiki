@@ -22,7 +22,7 @@
    * ...
  
 3. For debugging in the browser make sure to install & enable the necessary extensions.
-   * Chrome: [xdebug helper](hrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc?hl=de)
+   * Chrome: [xdebug helper](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc?hl=de)
 
 ## How to debug
 
