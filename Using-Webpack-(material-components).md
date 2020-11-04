@@ -34,3 +34,5 @@ docker exec -it app.catroweb npm run encore dev
 ```
 docker exec -it app.catroweb grunt
 ```
+
+8. After you finished implementation, you need to push the generated files from public/build/ to git
