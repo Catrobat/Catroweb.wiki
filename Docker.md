@@ -27,7 +27,7 @@ Just choose your operating system in the menu on the left side and follow the in
 * Enable HYPER-V in the windows features and reboot
 * Get and install Docker from [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
   Make sure Linux containers are used and then reboot
-* You might wanna create your docker id for docker hub and log in (not sure if necessary)
+* ~~You might wanna create your docker id for docker hub and log in (not sure if necessary)~~
 * Enable "Expose daemon on tcp://localhost/2375 without tls" in the docker settings if you plan to build the container in PhpStorm.
 * Info: make sure to use gitbash or something similar to run shell scripts. You can configure it as your defualt cli in the phpstorm settings too.
 
