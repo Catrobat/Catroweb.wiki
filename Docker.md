@@ -47,6 +47,10 @@ Just choose your operating system in the menu on the left side and follow the in
 ## Checkout the Catroweb Project
 
 * `git clone https://github.com/Catrobat/Catroweb-Symfony`
+* `cd Catroweb-Symfony`
+* `git remote add catroweb https://github.com/Catrobat/Catroweb.git`
+* `git checkout develop`
+* `git pull catroweb develop`
 
 You might want to use your own fork instead. Add as many remotes as you need. For a how-to git checkout another tutorial.
 
