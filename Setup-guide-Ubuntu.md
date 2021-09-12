@@ -22,7 +22,6 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
 eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
 brew install gcc
-brew install grunt
 
   ```
 
@@ -118,10 +117,9 @@ The hash used for the composer setup is for the version: v2.0.12. As new version
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
   npm install
-  npm install grunt
   composer install
   php bin/console catrobat:reset --hard
-  grunt
+  npm run dev
   ```
 
 8. **Setup Apache** :
