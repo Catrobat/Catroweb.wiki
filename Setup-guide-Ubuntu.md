@@ -71,24 +71,19 @@ sudo chown -R $(whoami) /usr/local
   ```
   Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
 
-4. Install **elasticsearch** (Foselastica is currently only supporting version < 7):
+4. Install **elasticsearch**
+https://ourcodeworld.com/articles/read/1508/how-to-install-elasticsearch-7-in-ubuntu-2004
 ```
-sudo apt install openjdk-8-jre-headless
-
-wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb
-wget https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-6.8.13.deb.sha512
-shasum -a 512 -c elasticsearch-6.8.13.deb.sha512 
-sudo dpkg -i elasticsearch-6.8.13.deb
-sudo systemctl start elasticsearch.service
+curl -fsSL https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee -a /etc/apt/sources.list.d/elastic-7.x.list
+sudo apt update
+sudo apt install elasticsearch
+sudo systemctl start elasticsearch
+sudo systemctl enable elasticsearch
 ```
 Check if it works with: 
 ```
 curl -X GET "localhost:9200/?pretty"
-```
-And for autostart on your system:
-```
-sudo /bin/systemctl daemon-reload
-sudo /bin/systemctl enable elasticsearch.service
 ```
 
 5. **Setup git** name and email:
