@@ -14,8 +14,11 @@ _Follow the installation guide (several times pressing y)_
 
 2. **Install Prerequisites**: 
   ```
-sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext git curl php-xdebug
+sudo apt install git
+sudo apt install curl
+sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext php-xdebug
 sudo apt install apache2
+sudo apt install npm
   ```
 
 3. **Install MariaDB and phpMyAdmin**:
