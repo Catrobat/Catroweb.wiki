@@ -1,10 +1,10 @@
 # Setup Guide Ubuntu
 
-#### 1. Setup operating system
+### 1. Setup operating system
 
 Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDb from apt in order for this step to work smoothly! Also tested with Ubuntu 20.
 
-_Optional you can update Ubuntu. 
+If you are already using an old Ubuntu version , here is a quick how-to upgrade:
   ```
 sudo apt update
 sudo apt upgrade
@@ -13,7 +13,7 @@ sudo do-release-upgrade
 _(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)_
 _Follow the installation guide (several times pressing y)_
 
-#### 2. Install Prerequisites: 
+### 2. Install prerequisites: 
   ```
 sudo apt install git
 sudo apt install curl
@@ -22,7 +22,7 @@ sudo apt install apache2
 sudo apt install npm
   ```
 
-3. **Install MariaDB and phpMyAdmin**:
+### 3. Install MariaDB and phpMyAdmin:
 
 ```
 sudo apt install mariadb-server
