@@ -34,8 +34,8 @@ sudo mysql_secure_installation
 sudo apt install mariadb-client
 ```
 
-Install phpmyadmin
-- db/phpmyadmin settings + db creation:  
+#### Install phpmyadmin 
+The installation process requires your input - choose the following:
    - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
    - choose dbconfig yes
 ```
@@ -47,16 +47,7 @@ If phpmyadmin has errors, just run:
 sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
-Installing  sass 
-```
-npm install -g sass
-```
-If you get permission errors run the following command and try again
-```
-sudo chown -R $(whoami) /usr/local
-```
-
-3.1 Configure and **set up MariaDb and Phpmyadmin**: 
+#### Configure and **set up MariaDb**: 
  
   ```
   sudo phpenmod mbstring
@@ -69,9 +60,10 @@ sudo chown -R $(whoami) /usr/local
   create database catroweb_dev;
   exit
   ```
-  Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
 
-4. Install **elasticsearch**
+Now you should be able to login to phpMyAdmin with **username**: root **passsword**: 'root'
+
+### 4. Install **elasticsearch**
 https://ourcodeworld.com/articles/read/1508/how-to-install-elasticsearch-7-in-ubuntu-2004
 ```
 curl -fsSL https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
@@ -86,16 +78,16 @@ Check if it works with:
 curl -X GET "localhost:9200/?pretty"
 ```
 
-5. **Setup git** name and email:
+### 5. **Setup git** name and email:
   ```
   git config --global user.name "user_name"
   git config --global user.email "email_id"
   ```
 
-6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
+### 6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
 
 
-7. **Setup Catroweb**:
+### 7. **Setup Catroweb**:
   ```
   git clone <your-forked-repo>
   cd Catroweb
@@ -117,7 +109,7 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
   npm run dev
   ```
 
-8. **Setup Apache** :
+### 8. **Setup Apache** :
   ```
   sudo ln -s PATH/TO/YOUR/PUBLIC/FOLDER /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
@@ -153,14 +145,14 @@ to look like this:
   sudo service apache2 restart
   ```
   
-9.  Install **Google Chrome** for testing
+### 9.  Install **Google Chrome** for testing
 ```
 sudo apt install gdebi-core wget
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo gdebi google-chrome-stable_current_amd64.deb
 ```
 
-10. Go to the root of the project & and generate the ssh keys and set the **permissions**:
+### 10. Go to the root of the project & and generate the ssh keys and set the **permissions**:
  
   ```
   sh ./docker/app/init-jwt-config.sh
