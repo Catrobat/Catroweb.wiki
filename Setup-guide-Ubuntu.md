@@ -55,7 +55,7 @@ If you get permission errors run the following command and try again
 sudo chown -R $(whoami) /usr/local
 ```
 
-3. Configure and **set up MariaDb and Phpmyadmin**: 
+3.1 Configure and **set up MariaDb and Phpmyadmin**: 
  
   ```
   sudo phpenmod mbstring
