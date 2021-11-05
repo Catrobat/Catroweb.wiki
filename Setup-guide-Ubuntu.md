@@ -108,12 +108,14 @@ curl -X GET "localhost:9200/?pretty"
 
  ```
   npm install
-  composer install
+  php composer.phar install
   php bin/console catrobat:reset --hard
   npm run dev
   ```
 
 If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
+
+If composer.phar is missing, move the composer file into your directory ;)
 
 
 ### 8. Setup Apache :
