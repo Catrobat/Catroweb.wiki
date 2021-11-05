@@ -16,15 +16,7 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext git curl php-xdebug
 sudo apt install apache2
-sudo apt install python2
-sudo apt install ruby
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-echo "eval \$($(brew --prefix)/bin/brew shellenv)" >>~/.profile
-eval $(/home/linuxbrew/.linuxbrew/bin/brew shellenv)
-brew install gcc
-
   ```
-
 
 3. **Install MariaDB and phpMyAdmin**:
 
