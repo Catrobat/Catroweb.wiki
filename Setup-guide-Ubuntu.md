@@ -15,12 +15,27 @@ _Follow the installation guide (several times pressing y)_
 
 ### 2. Install prerequisites: 
   ```
-sudo apt install git
 sudo apt install curl
 sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext php-xdebug
 sudo apt install apache2
 sudo apt install npm
   ```
+
+#### Install and Setup Git
+```
+sudo apt install git
+git config --global user.name "user_name"
+git config --global user.email "email_id"
+```
+
+#### Install Composer
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('sha384', 'composer-setup.php') === '906a84df04cea2aa72f40b5f787e49f22d4c2f19492ac310e8cba5b96ac8b64115ac402c8cd292b8a03482574915d1a8') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"
+``` 
+The hash used for the composer setup is for the version: v2.0.12. As new version gets added, the hash will be changed. So you can get the latest version codes from [here](https://getcomposer.org/download/)
 
 ### 3. Install MariaDB and phpMyAdmin:
 
@@ -78,30 +93,19 @@ Check if it works with:
 curl -X GET "localhost:9200/?pretty"
 ```
 
-### 5. **Setup git** name and email:
-  ```
-  git config --global user.name "user_name"
-  git config --global user.email "email_id"
-  ```
 
-### 6. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
+### 5. Go to https://github.com/Catrobat/Catroweb and **fork** the repository
 
 
-### 7. **Setup Catroweb**:
-  ```
+### 6. Setup Catroweb:
+```
   git clone <your-forked-repo>
   cd Catroweb
   git remote add catroweb https://github.com/Catrobat/Catroweb.git
   git checkout develop
   git pull catroweb develop
-  php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-  php -r "if (hash_file('sha384', 'composer-setup.php') === '756890a4488ce9024fc62c56153228907f1545c228516cbf63f885e036d37e9a59d27d63f46af1d4d07ee0f76181c7d3') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-  php composer-setup.php --install-dir /usr/bin --filename composer
-  php -r "unlink('composer-setup.php');"
-  ``` 
-The hash used for the composer setup is for the version: v2.0.12. As new version gets added, the hash will be changed. So you can get the latest version codes from [here](https://getcomposer.org/download/)
+```
 
-If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
  ```
   npm install
   composer install
@@ -109,9 +113,12 @@ If you get errors with npm, fix them as it is shown in the console with sudo npm
   npm run dev
   ```
 
-### 8. **Setup Apache** :
+If you get errors with npm, fix them as it is shown in the console with sudo npm audit fix / sudo npm audit fix --force
+
+
+### 8. Setup Apache :
   ```
-  sudo ln -s PATH/TO/YOUR/PUBLIC/FOLDER /var/www/catroweb
+  sudo ln -s PATH/TO/YOUR/CATROWEB_PUBLIC/FOLDER /var/www/catroweb
   sudo cp /etc/apache2/sites-available/000-default.conf /etc/apache2/sites-available/catroweb.conf
   ```
    Edit the catroweb.conf file
