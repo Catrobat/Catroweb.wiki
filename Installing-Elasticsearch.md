@@ -20,6 +20,7 @@ sudo systemctl enable elasticsearch
 ```
 sudo nano /etc/elasticsearch/jvm.options.d/jvm.options
 ```
+```
 -Xms1g
 -Xmx1g
 ```
