@@ -23,7 +23,6 @@ sudo nano /etc/elasticsearch/jvm.options.d/jvm.options
 -Xms1g
 -Xmx1g
 ```
-sudo systemctl restart elasticsearch
 ```
-
+sudo systemctl restart elasticsearch
 ```
