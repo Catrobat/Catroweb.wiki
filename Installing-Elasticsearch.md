@@ -15,3 +15,15 @@ sudo systemctl enable elasticsearch
 
 ### FOSElasticaBundle
   - Run `php bin/console fos:elastica:populate` for creating indexes and `php bin/console fos:elastica:reset` for resetting indexes.
+
+### Memory usage too high
+```
+sudo nano /etc/elasticsearch/jvm.options.d/jvm.options
+```
+-Xms1g
+-Xmx1g
+```
+sudo systemctl restart elasticsearch
+```
+
+```
