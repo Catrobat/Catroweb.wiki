@@ -1,8 +1,8 @@
 # [Home](https://github.com/Catrobat/Catroweb-Symfony/wiki)
  
 ### Setting up the Project
-* [Docker - Linux or Windows](https://github.com/Catrobat/Catroweb-Symfony/wiki/Docker)
-* [Ubuntu (VM or Native)](https://github.com/Catrobat/Catroweb-Symfony/wiki/Setup-guide-Ubuntu)
+* [Docker - Linux/Mac/Windows](https://github.com/Catrobat/Catroweb-Symfony/wiki/Docker)
+* [Ubuntu - VM/Native](https://github.com/Catrobat/Catroweb-Symfony/wiki/Setup-guide-Ubuntu)
 * [Installing Elasticsearch](https://github.com/Catrobat/Catroweb/wiki/Installing-Elasticsearch)
 * [Server Setup](https://github.com/Catrobat/Catroweb-Symfony/wiki/Server-Setup)
 * [Using Webpack (material components)](https://github.com/Catrobat/Catroweb/wiki/Using-Webpack-(material-components))
