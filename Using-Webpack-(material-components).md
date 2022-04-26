@@ -27,12 +27,9 @@ Insert into the js block at the end of the file:
 {{ encore_entry_script_tags('ENTRY NAME') }}
 ```
 
-7. Run encore and grunt:
+7. Run npm:
 ```
-docker exec -it app.catroweb npm run encore dev
-```
-```
-docker exec -it app.catroweb grunt
+docker exec -it app.catroweb npm run dev
 ```
 
 8. After you finished implementation, you need to push the generated files from public/build/ to git
