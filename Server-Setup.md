@@ -10,7 +10,7 @@ ssh username@host
   ```
   sudo apt update
   sudo apt upgrade
-  sudo apt install php7.4-common php7.4-ldap php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php7.4-fpm php7.4-mysql npm grunt mariadb-server php7.4-gd php7.4-zip
+  sudo apt install php8.1-common php8.1-ldap php8.1-cli php8.1-curl php8.1-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php8.1-fpm php8.1-mysql npm grunt mariadb-server php8.1-gd php8.1-zip
   sudo apt autoremove 
   npm install -g n
   n stable
@@ -42,7 +42,7 @@ username ALL = NOPASSWD:/usr/sbin/service nginx *
 username ALL = NOPASSWD:/usr/sbin/service php*
 ```
 
-5. Update the following values in the **/etc/php/X/fpm/php.ini** file. Make sure to replace X by the correct version number. (Eg. 7.3) Else the project upload will not work. Specify the values as you need them. The following are only example values!
+5. Update the following values in the **/etc/php/X/fpm/php.ini** file. Make sure to replace X by the correct version number. (Eg. 8.1) Else the project upload will not work. Specify the values as you need them. The following are only example values!
 ```
 memory_limit = 2G
 post_max_size = 256M
@@ -70,7 +70,7 @@ server {
     }
 
     location ~ ^/index\.php(/|$) {
-        fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;
+        fastcgi_pass unix:/var/run/php/php8.1-fpm.sock;
         fastcgi_split_path_info ^(.+\.php)(/.*)$;
         include fastcgi_params;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -95,7 +95,7 @@ server {
 
     location ~ \.php$ {
         include snippets/fastcgi-php.conf;
-        fastcgi_pass unix:/run/php/php7.3-fpm.sock;
+        fastcgi_pass unix:/run/php/php8.1-fpm.sock;
     }
 }
 
@@ -120,7 +120,7 @@ server {
     }
 
     location ~ ^/index\.php(/|$) {
-        fastcgi_pass unix:/var/run/php/php7.3-fpm.sock;
+        fastcgi_pass unix:/var/run/php/php8.1-fpm.sock;
         fastcgi_split_path_info ^(.+\.php)(/.*)$;
         include fastcgi_params;
         fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
@@ -145,7 +145,7 @@ server {
 
     location ~ \.php$ {
         include snippets/fastcgi-php.conf;
-        fastcgi_pass unix:/run/php/php7.3-fpm.sock;
+        fastcgi_pass unix:/run/php/php8.1-fpm.sock;
     }
 }
 ```
