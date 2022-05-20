@@ -164,14 +164,7 @@ sudo chmod -R 0777 /var/www/share
 ```
 
 9. Deploy onto the server. For more details look into the "How to Deploy" section.
-    This will fail, but will create all necessary files under "/var/www/share/release".
 
-   So now we can overwrite the parameters in config/packages/parameters.yml as needed.
-```
-cd /var/www/share/release
-cp config/packages/parameters.yml.dist config/packages/parameters.yml
-nano config/packages/parameters.yml
-```
 Make sure to use the correct db name, and define a secret! Credentials can only be found on Confluence.
  (https://confluence.catrob.at/display/MAN/%5BCredentials%5D+Catroweb+Servers+Parameters#space-menu-link-content)
 
