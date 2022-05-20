@@ -2,21 +2,21 @@
 
 ### 1. Setup operating system
 
-Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDb from apt in order for this step to work smoothly! Also tested with Ubuntu 20.
+Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDB from apt in order for this step to work smoothly! Also tested with Ubuntu 20.
 
-If you are already using an old Ubuntu version , here is a quick how-to upgrade:
+If you are already using an old Ubuntu version, here is a quick how-to upgrade:
   ```
 sudo apt update
 sudo apt upgrade
 sudo do-release-upgrade
   ```
-_(if this command fails, you have to open the file /etc/update-manager/release-upgrades with sudo rights and change promt=lts to promt=normal)_
+_(if this command fails, you have to open the file /etc/update-manager/release-upgrades with Sudo rights and change promt=lts to promt=normal)_
 _Follow the installation guide (several times pressing y)_
 
 ### 2. Install prerequisites: 
   ```
 sudo apt install curl
-sudo apt install php7.4-common php7.4-cli php7.4-curl php7.4-intl php-apcu php-imagick php-mbstring gettext php-xdebug
+sudo apt install php8.1-common php8.1-cli php8.1-curl php8.1-intl php-apcu php-imagick php-mbstring gettext php-xdebug
 sudo apt install apache2
 sudo apt install npm
   ```
