@@ -7,4 +7,4 @@ Please read these things carefully and ask if something is not clear.
 - Read about our [Workflow](https://github.com/Catrobat/Catroweb-Symfony/wiki/Workflow), [Coding Standard](https://github.com/Catrobat/Catroweb/wiki/Coding-Standard) and [How To Test](https://github.com/Catrobat/Catroweb/wiki/How-To-Test).
 - Further information can be found in the section: Tutorials & Cheat-sheets
 
-Sincerely the Catroweb-team.
+Sincerely the Catroweb-team!
