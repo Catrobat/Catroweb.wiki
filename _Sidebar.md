@@ -27,4 +27,4 @@
 ### [How to deploy](https://github.com/Catrobat/Catroweb-Symfony/wiki/How-To-Deploy)
 
 ### API
-*[Catroweb-API (CAPI)](https://github.com/Catrobat/Catroweb/wiki/Catroweb-API)
+* [Catroweb-API (CAPI)](https://github.com/Catrobat/Catroweb/wiki/Catroweb-API)
