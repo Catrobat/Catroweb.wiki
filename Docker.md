@@ -96,8 +96,8 @@ And here are some **helpful links** if you want to dive deeper into docker or ju
 ## Running Catroweb dev in Docker
 ```bash
 cd docker
-docker-compose -f docker-compose.dev.yml build
-docker-compose -f docker-compose.dev.yml up -d
+docker-compose -f docker-compose.dev.yaml build
+docker-compose -f docker-compose.dev.yaml up -d
 ```
 
 This will start up the following containers:
@@ -168,8 +168,8 @@ you can deactivate xdebug in the container - just execute:
 ## Running a reduced container containing only testing tools. (Used by CI)
 ```bash
 cd docker
-docker-compose -f docker-compose.test.yml build
-docker-compose -f docker-compose.test.yml up
+docker-compose -f docker-compose.test.yaml build
+docker-compose -f docker-compose.test.yaml up
 ```
 
 ## Docker commands
@@ -214,14 +214,14 @@ docker-compose -f docker-compose.test.yml up
 ## Docker-compose commands
  - Show logs
    ```bash
-   docker-compose -f docker-compose.dev.yml logs
+   docker-compose -f docker-compose.dev.yaml logs
    ```
 
 ## Docker in phpStorm
 
 * In phpStorm open the edit Run/Debug configuration window (Menu -> Run -> Edit Configurations...)
 * Press on the + symbol then on Docker -> Docker-compose
-* Add the docker/docker-compose.dev.yml file
+* Add the docker/docker-compose.dev.yaml file
 * optional: use --force-build option
 * Note for Windows users: if the server can't be autodetected check your Dockerconfig. You must "Expose daemon on tcp://localhost/2375 without tls"
 
