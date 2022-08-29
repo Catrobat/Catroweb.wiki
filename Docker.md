@@ -29,7 +29,7 @@ Just choose your operating system in the menu on the left side and follow the in
   Make sure Linux containers are used and then reboot
 * ~~You might wanna create your docker id for docker hub and log in (not sure if necessary)~~
 * Enable "Expose daemon on tcp://localhost/2375 without tls" in the docker settings if you plan to build the container in PhpStorm.
-* Info: make sure to use gitbash or something similar to run shell scripts. You can configure it as your defualt cli in the phpstorm settings too.
+* :exclamation: Info: make sure to use gitbash or something similar to run shell scripts. You can configure it as your default CLI in the phpstorm settings too. Have a look at this [link](https://www.jetbrains.com/help/phpstorm/configuring-line-endings-and-line-separators.html#:~:text=From%20the%20main%20menu%2C%20select%20File%20%7C%20File%20Properties%20%7C%20Line,ending%20style%20from%20the%20list). :fire:
 
 
 ## Install Git (if you haven't already)
