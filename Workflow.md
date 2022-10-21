@@ -8,7 +8,7 @@
 Never push any changes directly to those branches! Always create Pull Requests!
 - **develop**: The develop branch is our development branch and represents the current state of the project including all already merged changes for the next release. This is the branch you should be working with and merge your PRs into. 
 - **master**: The master branch represents the current state of the [share](https://share.catrob.at/pocketcode/) and should be the only branch that gets released to the public. 
-- **release/XX**: Before releasing a new release branch is created (from _develop_). This branch will be tested and hot-fixed, but no new features will be added. When releasing this branch will be merged into _develop_ and _master_ and then deleted.
+- **release/XYZ**: Before releasing a new release branch is created (from _develop_). This branch will be tested and hot-fixed, but no new features will be added. When releasing this branch will be merged into _develop_ and _master_ and then deleted.
 
 ## Checking out the newest version of the project
 Before starting to work on your ticket make sure to work with the latest version of the projects official public repository, lets call the remote _catroweb_.
@@ -18,13 +18,11 @@ Before starting to work on your ticket make sure to work with the latest version
   ```
 Do not forget to reset the project. 
   ```
-  php composer.phar install
-  bin/console catro:reset --hard
-  grunt
+  bin/console catrobat:reset --hard
   ```
-Then create and check out a new branch for your ticket XX.
+Then create and check out a new branch for your ticket XXX.
   ```
-  git checkout -b SHARE-XX
+  git checkout -b SHARE-XXX
   ```
 That's it! Now you can start working on your ticket.
 
@@ -37,9 +35,9 @@ That's it! Now you can start working on your ticket.
    Line 2: empty line 
    Lines 3 - X: actual commit message; first focusing on WHY then focusing on WHAT you have changed.
   ```
-Squash your commits, there must be only 1 commit! (XX is the number of your commits)
+Squash your commits, there must be only 1 commit! (X is the number of your commits)
   ```
-  git reset --soft HEAD~XX &&
+  git reset --soft HEAD~X &&
   git commit
   ```
   When there is only one commit and you just need to change the commit message you can use:
@@ -57,7 +55,7 @@ Squash your commits, there must be only 1 commit! (XX is the number of your comm
 ```
 git checkout develop
 git pull catroweb develop
-git checkout SHARE-XX
+git checkout SHARE-XXX
 git rebase -i develop
 ```
 Resolve the conflicts. E.g. Phpstorm has great tools to resolve such conflicts.
