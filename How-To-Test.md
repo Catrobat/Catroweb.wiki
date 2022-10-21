@@ -111,7 +111,7 @@ Static analysis does not require the software to be executed. Every path and its
   - Statically analyzes javascript code (depends on node and npm)
   - Config defined in `.eslintrc.yml`
   - Run: `npm run test`
-  - Automatic fix support: ``npm run fix
+  - Automatic fix support: `npm run fix`
 
 - [StyleLint](https://stylelint.io/):
   - Statically analyzes Sass and CSS files (depends on node and npm)
