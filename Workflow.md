@@ -18,6 +18,7 @@ Before starting to work on your ticket make sure to work with the latest version
   ```
 Do not forget to reset the project. 
   ```
+  composer install
   bin/console catrobat:reset --hard
   ```
 Then create and check out a new branch for your ticket XXX.
