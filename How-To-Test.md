@@ -14,7 +14,7 @@ To run the tests for the Catroweb project you need a full set up dev or test env
 You can either follow the tutorial to set up the project natively or use Docker.
 
 E.g.:
-For testing with docker, there is a [testing container](https://github.com/Catrobat/Catroweb-Symfony/wiki/Docker#running-catroweb-test-in-docker) available. 
+For testing with docker, there is a [testing container](https://github.com/Catrobat/Catroweb/wiki/Docker#running-catroweb-test-in-docker) available. 
 
 ##### Step 1:
 Before starting your tests clear the cache for the test environment! 
@@ -30,7 +30,7 @@ PHPUnit tests are not limited. You can write anything from unit tests to functio
 
 #### Where do I find the files for these tests?
 - Configuration: `phpunit.xml(.dist)?`
-- Tests: `tests/phpUnit/...`
+- Tests: `tests/PhpUnit/`
 
 #### How do I run these tests?
 ```bin/phpunit tests```
@@ -39,15 +39,15 @@ PHPUnit tests are not limited. You can write anything from unit tests to functio
 ```bin/phpunit tests --filter <methode-name> <file-path>```
 
 #### How do I generate code coverage reports?
-```bin/phpunit --coverage-html tests/testreports/coverage/phpunit --coverage-clover=tests/testreports/coverage/phpunit/coverage.xml```
+```bin/phpunit --coverage-html tests/TestReports/CoverageReports/PhpUnit --coverage-clover=tests/TestReports/CoverageReports/PhpUnit/coverage.xml```
 
 ## Behat
 Behat is a StoryBDD tool. It is optimized for behavior-driven development (BDD). With Behat, tests are written as feature specification in the Gherkin format - a human-readable business language. Therefore, tests can be specified and read even by non-developers. The actual logic is hidden in PHP context files and mapped to the specifications. Currently, Behat consists of around ~50% UI tests. UI tests are very slow. Consider writing many unit tests and only a few UI integration tests.
 
 #### Where do I find the files for these tests?
 - Configuration: `behat.yml(.dist)?`
-- Feature descriptions: `tests/behat/features/`
-- Context logic: `tests/behat/context/`
+- Feature descriptions: `tests/BehatFeatures/web/`
+- Context logic: `src/System/Behat/Context/`
 
 #### How do I run these tests?
 Step 0: Since most tests are UI tests it is essential to start the headless chrome in the background before running the tests:
@@ -71,12 +71,12 @@ If you create new suites - Also add them to the CI! (`.github/tests.yml`)
 
 Provide the path to the file to run only a specific feature file. (Could also be a whole directory!) If you add the line number of a scenario to the path you can run a particular scenario. Make sure to define the suite when you are checking a specific feature. The test will be way much faster, since not every hook from every suite must be executed. Just from that one suite.
 ```
-bin/behat -s web-admin tests/behat/features/admin/<file-name>.feature:<line-number>
+bin/behat -s web-admin tests/BehatFeatures/web/admin/<file-name>.feature:<line-number>
 ```
 
 #### What if a test case fails?
-- UI tests that fail generate a screenshot: `tests/testreports/screens/` 
-- Additional info might be logged in **errors.json** in `tests/testreports/behat/`
+- UI tests that fail generate a screenshot: `tests/TestReports/TestScreenshots/`
+- Additional info might be logged in **errors.json** in `tests/TestReports/Behat/`
 
 #### I have no idea why a test failed?
 - The **first Behat UI-test** might fail after clearing the cache.
@@ -94,7 +94,7 @@ Might use a different version for the `dmore/chrome/driver`. Or maybe you can fi
 
 - After a fresh project setup: you might get fatal errors. Just reset **SQLite permissions**:
 ```
-chmod o+w+x tests/behat/sqlite/ -R
+chmod o+w+x tests/BehatFeatures/sqlite/ -R
 ```
 
 - **Caching issues:** If your changes in feature files seem to change nothing you can try to clear the cache
