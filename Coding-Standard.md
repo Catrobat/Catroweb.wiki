@@ -18,9 +18,10 @@ A project should look like it was written by only one developer. **Consistency**
 
 
 ### Additional information:
-- All .scss, .js (and image) files should be in the assets folder. <br>
-Do not create/move them directly to the public folder. This is done automatically by our task runner 'Grunt'. 
+- All .scss, .js (and image) files should be in the assets folder.<br>
+Do not create/move them directly to the public folder. This is done automatically by npm.
 
 - For more details feel free to look up the config files in the project if necessary.
 
-- The Continuous Integration system will automatically check your code Style on every Pull Request. But it will not fix it.
+- The Continuous Integration system will automatically check your code style on every pull request, but will not fix it and fail on errors.<br>
+It is advised to run the commands before pushing.
