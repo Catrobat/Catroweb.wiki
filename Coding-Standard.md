@@ -23,5 +23,4 @@ Do not create/move them directly to the public folder. This is done automaticall
 
 - For more details feel free to look up the config files in the project if necessary.
 
-- The Continuous Integration system will automatically check your code style on every pull request, but will not fix it and fail on errors.<br>
-It is advised to run the commands before pushing.
+- The Continuous Integration system will automatically check your code style on every pull request, but will not fix it and fail on errors. It is advised to run the mentioned commands before pushing.
