@@ -110,20 +110,20 @@ Static analysis does not require the software to be executed. Every path and its
 - [Eslint](https://eslint.org/):
   - Statically analyzes javascript code (depends on node and npm)
   - Config defined in `.eslintrc.yml`
-  - Run: `npm run test`
-  - Automatic fix support: `npm run fix`
+  - Run: `npm run test-js`
+  - Automatic fix support: `npm run fix-js`
 
 - [StyleLint](https://stylelint.io/):
   - Statically analyzes Sass and CSS files (depends on node and npm)
   - Config defined in `.stylelintrc.json`
-  - Run: `npm run test-style`
-  - Automatic fix support: `npm run fix-style`
+  - Run: `npm run test-css`
+  - Automatic fix support: `npm run fix-css`
 
 - [Php-CS-Fixer](https://github.com/FriendsOfPHP/PHP-CS-Fixer):
   - Reports code style issues in php files
   - config defined in `.php_cs(.dist)`
-  - Run: `bin/php-cs-fixer fix --diff --dry-run --allow-risky=yes --verbose --format=txt`
-  - Automatic fix support: `bin/php-cs-fixer fix --diff --allow-risky=yes --verbose --format=txt`
+  - Run: `npm run test-php` or `bin/php-cs-fixer fix --diff --dry-run --allow-risky=yes --verbose --format=txt`
+  - Automatic fix support: `npm run fix-php` or `bin/php-cs-fixer fix --diff --allow-risky=yes --verbose --format=txt`
 
 - [PhpStan](https://phpstan.org/):
   - Statically analyzes php files (The more strongly-typed the code is, the more information we get)
