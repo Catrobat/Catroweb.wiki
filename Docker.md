@@ -56,7 +56,6 @@ You might want to use your own fork instead. Add as many remotes as you need. Fo
   git remote add catroweb https://github.com/Catrobat/Catroweb.git
   git checkout develop
   git pull catroweb develop
-  sudo apt install composer
   ``` 
 
 * Optionally: you could just add the project directly via PHPStorm - "get project from version control"
@@ -67,7 +66,7 @@ In this section we discuss the general usage of docker and what docker does.
 \
 Docker is a tool that makes it easy to run complex applications (like Catroweb) on different operating systems.
 This is accomplished by bundling the application into a container. Every container can be imagined as a virtual machine.
-We specifically use docker-compose which automatically bundles different services each into one container.
+We specifically use 'docker compose' which automatically bundles different services each into one container.
 
 #### Catroweb needs 3 services for development purposes:
 - The application itself is the container with the name app.catroweb.dev, which runs ubuntu with the whole catroweb code.
@@ -96,8 +95,8 @@ And here are some **helpful links** if you want to dive deeper into docker or ju
 ## Running Catroweb dev in Docker
 ```bash
 cd docker
-docker-compose -f docker-compose.dev.yaml build
-docker-compose -f docker-compose.dev.yaml up -d
+docker compose -f docker-compose.dev.yaml build
+docker compose -f docker-compose.dev.yaml up -d
 ```
 
 This will start up the following containers:
@@ -168,8 +167,8 @@ you can deactivate xdebug in the container - just execute:
 ## Running a reduced container containing only testing tools. (Used by CI)
 ```bash
 cd docker
-docker-compose -f docker-compose.test.yaml build
-docker-compose -f docker-compose.test.yaml up
+docker compose -f docker-compose.test.yaml build
+docker compose -f docker-compose.test.yaml up
 ```
 
 ## Docker commands
@@ -211,10 +210,10 @@ docker-compose -f docker-compose.test.yaml up
   ```bash
   docker cp app.catroweb/var/www/catroweb/tests/testreports/screens ~/screens
   ```
-## Docker-compose commands
+## Docker compose commands
  - Show logs
    ```bash
-   docker-compose -f docker-compose.dev.yaml logs
+   docker compose -f docker-compose.dev.yaml logs
    ```
 
 ## Docker in phpStorm
