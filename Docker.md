@@ -96,7 +96,7 @@ And here are some **helpful links** if you want to dive deeper into docker or ju
 ```bash
 cd docker
 docker compose -f docker-compose.dev.yaml build
-docker compose -f docker-compose.dev.yaml up -d
+docker compose -f docker-compose.dev.yaml up
 ```
 
 This will start up the following containers:
