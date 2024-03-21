@@ -9,6 +9,7 @@
 - [Docker commands](#docker-commands)
 - [Docker in phpStorm](#docker-in-phpstorm)
 
+
 # Installation
 
 ## Install docker
@@ -22,7 +23,7 @@ Just choose your operating system in the menu on the left side and follow the in
 
 * If you are using docker on Linux take a look at the [**post install instructions**](https://docs.docker.com/install/linux/linux-postinstall).
 
-### WINDOWS 10 PRO
+### WINDOWS 10/11 PRO (Might not work properly, we recommend Linux)
 
 * Enable HYPER-V in the windows features and reboot
 * Get and install Docker from [Docker Hub](https://hub.docker.com/editions/community/docker-ce-desktop-windows/)
@@ -43,11 +44,10 @@ Just choose your operating system in the menu on the left side and follow the in
 
 **Important:** Make sure to checkout **Unix style line endings** and also commit with Unix style line endings. (Else our docker container will not build/run). Gitscm asks you in the installation process. Else you need to modify git manually before checking out the repository. (``)
 
+
 ## Checkout the Catroweb Project
 
-* `git clone https://github.com/Catrobat/Catroweb.git`
-
-You might want to use your own fork instead. Add as many remotes as you need. For a how-to git checkout another tutorial.
+You want to use your own fork of `https://github.com/Catrobat/Catroweb.git`. Add as many remotes as you need. For a how-to git checkout another tutorial.
 
   ```
   git clone <your-forked-repo>
@@ -80,6 +80,7 @@ We specifically use 'docker compose' which automatically bundles different servi
 - And a phpMyAdmin container with the name phpmyadmin.catroweb.dev
 
 #### Order
+
 The services are started in a specific order. First, it deploys *MariaDB* then it starts *phpMyAdmin* and finally the *app*.
 The App service waits for MariaDB to successfully create the database before migrating via doctrine.
 When the migration finishes successfully, the apache2 server in the app container is started and listens to the 8080 port on the host. 
@@ -92,6 +93,7 @@ And here are some **helpful links** if you want to dive deeper into docker or ju
 
 
 ## Running Catroweb dev in Docker
+
 ```bash
 cd docker
 docker compose -f docker-compose.dev.yaml build
@@ -110,7 +112,6 @@ This will start up the following containers:
 
 - #### Chrome
    Used in behat tests. No need to manually start chrome headless anymore. Yay.
-
 
 - #### phpMyAdmin
     <http://localhost:8081> to open to phpMyAdmin
@@ -145,11 +146,13 @@ This will start up the following containers:
        -- Option B: run composer install and npm on the host (if you have it on your system anyway)
 
 #### Notes:
+
 - If you have a timeout while executing the reset or if the execution is very slow in general,
 you can deactivate xdebug in the container - just execute:
     ```
     docker exec -it app.catroweb rm /etc/php/7.3/cli/conf.d/20-xdebug.ini
     ```
+
 
 ## Testing (for more details checkout the testing wiki)
 
@@ -163,12 +166,15 @@ you can deactivate xdebug in the container - just execute:
     docker exec -it app.catroweb bin/behat
     ```
 
+
 ## Running a reduced container containing only testing tools. (Used by CI)
+
 ```bash
 cd docker
 docker compose -f docker-compose.test.yaml build
 docker compose -f docker-compose.test.yaml up
 ```
+
 
 ## Docker commands
 
@@ -209,19 +215,22 @@ docker compose -f docker-compose.test.yaml up
   ```bash
   docker cp app.catroweb/var/www/catroweb/tests/testreports/screens ~/screens
   ```
+
+
 ## Docker compose commands
  - Show logs
    ```bash
    docker compose -f docker-compose.dev.yaml logs
    ```
 
-## Docker in phpStorm
 
-* In phpStorm open the edit Run/Debug configuration window (Menu -> Run -> Edit Configurations...)
+## Docker in PhpStorm
+
+* In PhpStorm open the edit Run/Debug configuration window (Menu -> Run -> Edit Configurations...)
 * Press on the + symbol then on Docker -> Docker-compose
 * Add the docker/docker-compose.dev.yaml file
 * optional: use --force-build option
 * Note for Windows users: if the server can't be autodetected check your Dockerconfig. You must "Expose daemon on tcp://localhost/2375 without tls"
 
-With this configuration, you can build and run the containers directly from phpStorm.
-You can then use the docker menu on the bottom of phpStorm to look at the logs or execute commands.
+With this configuration, you can build and run the containers directly from PhpStorm.
+You can then use the docker menu on the bottom of PhpStorm to look at the logs or execute commands.
