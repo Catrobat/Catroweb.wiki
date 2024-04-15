@@ -10,7 +10,7 @@ ssh username@host
   ```
   sudo apt update
   sudo apt upgrade
-  sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php8.3-fpm php8.3-mysql npm mariadb-server php8.3-gd php8.3-zip
+  sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php-apcu php-imagick php-mbstring php-gettext git curl php-xdebug nginx php8.3-fpm php8.3-mysql npm mariadb-server php8.3-gd php8.3-zip php8.3-xml
   sudo apt autoremove 
   npm install -g n
   n stable
