@@ -16,7 +16,7 @@ _Follow the installation guide (several times pressing y)_
 ### 2. Install prerequisites: 
   ```
 sudo apt install curl
-sudo apt install php8.1-common php8.1-zip php8.1-cli php8.1-curl php8.1-intl php-apcu php-imagick php-mbstring gettext php-xdebug
+sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
 sudo apt install apache2
 sudo apt install npm
   ```
