@@ -1,8 +1,20 @@
 # Setup Guide Ubuntu (WSL)
 
-Just run the script -> 
+Fork and check-out the project
+
 ```
-#!/bin/bash
+# Setup the Catroweb project
+git clone <your repo URL>
+cd Catroweb
+git remote add catroweb https://github.com/Catrobat/Catroweb.git
+git checkout develop
+git pull catroweb develop
+```
+
+Then just run this script `./bin/inital_setup`
+
+```
+#!/bin/bash 
 
 ## This script is used to install the necessary packages for a new Ubuntu 24 distro
 
@@ -52,15 +64,6 @@ echo "deb https://artifacts.elastic.co/packages/7.x/apt stable main" | sudo tee 
 sudo apt update
 sudo apt install elasticsearch
 sudo service elasticsearch start
-
-# Setup the Catroweb project
-echo "Please enter your git Catroweb forked repo url:"
-read repo_url
-git clone $repo_url
-cd Catroweb
-git remote add catroweb https://github.com/Catrobat/Catroweb.git
-git checkout develop
-git pull catroweb develop
 
 ## Install the project dependencies
 npm install
