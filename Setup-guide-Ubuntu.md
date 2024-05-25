@@ -17,6 +17,8 @@ _Follow the installation guide (several times pressing y)_
   ```
 sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
 sudo apt install apache2 curl npm composer
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash 
+nvm install node
   ```
 
 #### Install and Setup Git
