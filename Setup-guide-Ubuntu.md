@@ -19,6 +19,7 @@ sudo apt install curl
 sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
 sudo apt install apache2
 sudo apt install npm
+sudo apt install composer
   ```
 
 #### Install and Setup Git
@@ -27,15 +28,6 @@ sudo apt install git
 git config --global user.name "user_name"
 git config --global user.email "email_id"
 ```
-
-#### Install Composer
-```
-php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-php -r "if (hash_file('sha384', 'composer-setup.php') === '906a84df04cea2aa72f40b5f787e49f22d4c2f19492ac310e8cba5b96ac8b64115ac402c8cd292b8a03482574915d1a8') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-php composer-setup.php
-php -r "unlink('composer-setup.php');"
-``` 
-The hash used for the composer setup is for the version: v2.0.12. As new version gets added, the hash will be changed. So you can get the latest version codes from [here](https://getcomposer.org/download/)
 
 ### 3. Install MariaDB and phpMyAdmin:
 
