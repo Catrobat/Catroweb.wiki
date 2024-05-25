@@ -1,8 +1,8 @@
-# Setup Guide Ubuntu
+# Setup Guide Ubuntu (WSL)
 
 ### 1. Setup operating system
 
-Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 18.04.1 or higher to install MariaDB from apt in order for this step to work smoothly! Also tested with Ubuntu 20.
+Download and install **Ubuntu** from [here.](http://www.ubuntu.com/) You need Ubuntu 24.04 or higher to install MariaDB from apt for this step to work smoothly! Also works with WSL, just visit the Microsoft Store.
 
 If you are already using an old Ubuntu version, here is a quick how-to upgrade:
   ```
@@ -15,11 +15,8 @@ _Follow the installation guide (several times pressing y)_
 
 ### 2. Install prerequisites: 
   ```
-sudo apt install curl
 sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
-sudo apt install apache2
-sudo apt install npm
-sudo apt install composer
+sudo apt install apache2 curl npm composer
   ```
 
 #### Install and Setup Git
@@ -29,7 +26,7 @@ git config --global user.name "user_name"
 git config --global user.email "email_id"
 ```
 
-### 3. Install MariaDB and phpMyAdmin:
+### 3. Install MariaDB:
 
 ```
 sudo apt install mariadb-server
@@ -39,19 +36,6 @@ sudo mysql_secure_installation
 ```
 ```
 sudo apt install mariadb-client
-```
-
-#### Install phpmyadmin 
-The installation process requires your input - choose the following:
-   - choose apache2  (**check it with 'space'** (if there is no * it is  **NOT** checked!,))  
-   - choose dbconfig yes
-```
-sudo apt install phpmyadmin
-```
-
-If phpmyadmin has errors, just run:
-```
-sudo sed -i "s/|\s*\((count(\$analyzed_sql_results\['select_expr'\]\)/| (\1)/g" /usr/share/phpmyadmin/libraries/sql.lib.php
 ```
 
 #### Configure and **set up MariaDb**: 
