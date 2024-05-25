@@ -11,7 +11,7 @@ git checkout develop
 git pull catroweb develop
 ```
 
-Then just run this script `./bin/inital_setup`
+Then just run this script `sudo ./bin/inital_setup`
 
 ```
 #!/bin/bash 
