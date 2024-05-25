@@ -25,7 +25,7 @@ sudo apt update
 sudo apt upgrade
 
 # Install the necessary packages
-sudo apt install curl
+sudo apt install curl acl
 
 ## Php and its extensions, composer (php package manager)
 sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
@@ -130,7 +130,7 @@ _Follow the installation guide (several times pressing y)_
 ### 2. Install prerequisites: 
   ```
 sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
-sudo apt install apache2 curl npm composer
+sudo apt install apache2 curl npm composer acl
 curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash 
 nvm install node
   ```
