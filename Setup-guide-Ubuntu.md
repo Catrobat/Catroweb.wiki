@@ -6,7 +6,7 @@ Fork and check-out the project
 # Setup the Catroweb project
 git clone <your repo URL>
 cd Catroweb
-git remote add catroweb https://github.com/Catrobat/Catroweb.git
+git remote add catroweb git@github.com:Catrobat/Catroweb.git
 git checkout develop
 git pull catroweb develop
 ```
