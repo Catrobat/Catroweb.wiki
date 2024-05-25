@@ -12,6 +12,8 @@ git pull catroweb develop
 ```
 
 Then just run this script `sudo ./bin/inital_setup`
+Just use root as the new DB password, and also answer Y to all DB related questions :)
+
 
 ```
 #!/bin/bash 
