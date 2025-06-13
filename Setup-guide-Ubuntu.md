@@ -21,6 +21,7 @@ Just use root as the new DB password, and also answer Y to all DB related questi
 ## This script is used to install the necessary packages for a new Ubuntu 24 distro
 
 # Start by upgrading and updating the system
+sudo LC_ALL=C.UTF-8 add-apt-repository ppa:ondrej/php # Press enter to confirm.
 sudo apt update
 sudo apt upgrade
 
