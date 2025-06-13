@@ -28,7 +28,7 @@ sudo apt upgrade
 sudo apt install curl acl
 
 ## Php and its extensions, composer (php package manager)
-sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
+sudo apt install php8.4-common php8.4-ldap php8.4-cli php8.4-curl php8.4-intl php8.4-apcu php8.4-imagick php8.4-mbstring php8.4-xml php8.4-fpm php8.4-mysql php8.4-gd php8.4-zip
 sudo apt install composer
 
 ## Node and npm (node package manager)
@@ -53,7 +53,7 @@ sudo mysql_secure_installation
 
 ## Web server (Apache)
 sudo apt install apache2 libapache2-mod-php
-sudo a2enmod php8.3
+sudo a2enmod php8.4
 sudo service apache2 start
 
 ## Install google chrome browser (needed for testing with selenium/behat)
@@ -136,7 +136,7 @@ _Follow the installation guide (several times pressing y)_
 
 ### 2. Install prerequisites: 
   ```
-sudo apt install php8.3-common php8.3-ldap php8.3-cli php8.3-curl php8.3-intl php8.3-apcu php8.3-imagick php8.3-mbstring php8.3-xml php8.3-fpm php8.3-mysql php8.3-gd php8.3-zip
+sudo apt install php8.4-common php8.4-ldap php8.4-cli php8.4-curl php8.4-intl php8.4-apcu php8.4-imagick php8.4-mbstring php8.4-xml php8.4-fpm php8.4-mysql php8.4-gd php8.4-zip
 sudo apt install apache2 curl npm composer acl
 curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash 
 nvm install node
