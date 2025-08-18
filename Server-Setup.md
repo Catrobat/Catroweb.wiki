@@ -15,7 +15,6 @@ ssh username@host
   sudo apt autoremove 
   npm install -g n
   n stable
-  npm install -g sass
   ```
 
 3. Configure and **set up MariaDb** + DB. 
