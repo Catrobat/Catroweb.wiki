@@ -1,3 +1,4 @@
+## Editing Welcome to the Catroweb wiki!
 This space contains everything you need to set up the project, understand our workflow, and start contributing effectively.
 
 Please read the following sections carefully.  
