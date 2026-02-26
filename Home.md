@@ -1,1 +1,1 @@
-We are no longer using the wiki Feature. Rather checkout [our docs/readme](https://github.com/Catrobat/Catroweb/blob/develop/docs/README.md)
+Checkout [our docs/readme](https://github.com/Catrobat/Catroweb/blob/develop/docs/README.md)
