@@ -1,1 +1,1 @@
-Checkout [our docs/readme](https://github.com/Catrobat/Catroweb/blob/develop/docs/README.md)
+Checkout our documentation via [readme](https://github.com/Catrobat/Catroweb/blob/develop/docs/README.md)
